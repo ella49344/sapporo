@@ -1,0 +1,2309 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>삿포로 가족 여행</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif;background:#e8f0f8;min-height:100vh;font-size:16px}
+.app{max-width:520px;margin:0 auto;background:#fff;min-height:100vh}
+.header{background:#1a6fba;color:#fff;padding:20px 18px 16px;text-align:center}
+.header h1{font-size:18px;font-weight:600;line-height:1.5;margin-bottom:4px;color:#fff}
+.header p{font-size:14px;color:rgba(255,255,255,.9)}
+.tabs{display:flex;background:#1559a0}
+.tab{flex:1;min-width:0;padding:11px 4px 10px;text-align:center;cursor:pointer;border:none;background:transparent;color:rgba(255,255,255,.6);font-family:inherit;font-size:13px;font-weight:600;transition:all .2s;border-bottom:3px solid transparent;white-space:nowrap}
+.tab.active{color:#fff;border-bottom:3px solid #5bc8f5;background:#2980d4}
+.tab-date{font-size:11px;font-weight:400;display:block;opacity:.85;margin-top:1px}
+.content{padding-bottom:60px}
+.sec-hd{background:#2980d4;color:#fff;padding:13px 16px 11px;display:flex;align-items:center;gap:10px;cursor:pointer;user-select:none}
+.sec-time{font-size:12px;font-weight:600;background:rgba(255,255,255,.22);padding:3px 9px;border-radius:20px;white-space:nowrap;color:#fff;flex-shrink:0}
+.sec-ttl{font-size:14px;font-weight:600;flex:1;color:#fff;line-height:1.4}
+.chev{font-size:16px;color:#fff;flex-shrink:0;transition:transform .2s;display:inline-block}
+.chev.open{transform:rotate(180deg)}
+.sec-bd{padding:15px 16px 13px;border-bottom:1px solid #dde8f5;display:none}
+.sec-bd.open{display:block}
+.hl{background:#eaf4ff;border-left:4px solid #2980d4;padding:11px 13px;border-radius:0 8px 8px 0;margin:10px 0;font-size:14px;line-height:1.75;color:#1a3a5c}
+.tip{background:#e8f5e9;border-radius:8px;padding:11px 13px;margin:10px 0;font-size:13px;line-height:1.7;color:#1b5e20}
+.warn{background:#fff8e1;border-radius:8px;padding:11px 13px;margin:10px 0;font-size:13px;line-height:1.7;color:#7c5300}
+.bt{font-size:14px;line-height:1.8;color:#1e2d3d}
+.card{background:#fff;border:1px solid #c5ddf5;border-radius:10px;padding:13px 15px;margin:10px 0}
+.cname{font-size:15px;font-weight:700;color:#1a3a5c;margin-bottom:5px}
+.cmeta{font-size:13px;color:#4a6a8a;margin-bottom:8px;line-height:1.6}
+.bdg{display:inline-block;font-size:11px;padding:2px 7px;border-radius:20px;margin:2px 3px 2px 0;font-weight:600}
+.bdg-b{background:#dbeeff;color:#1a4f8a}
+.bdg-g{background:#d4edda;color:#155724}
+.bdg-w{background:#fff3cd;color:#856404}
+.mi{font-size:13px;line-height:1.7;color:#1e2d3d;padding:5px 0;border-bottom:1px solid #eef3f8}
+.mi:last-child{border-bottom:none}
+.sub-sec{margin:13px 0}
+.sub-ttl{font-size:14px;font-weight:700;color:#1a3a5c;margin-bottom:6px;padding-bottom:4px;border-bottom:2px solid #dbeeff}
+.cat-lbl{font-size:12px;font-weight:700;color:#2980d4;margin:10px 0 4px;letter-spacing:.3px}
+.time-lbl{font-size:13px;font-weight:700;color:#1a6fba;margin:8px 0 2px}
+.sect-intro{font-size:14px;color:#4a6a8a;margin:0 0 10px;font-style:italic}
+.dp{display:none}
+.dp.active{display:block}
+</style>
+</head>
+<body>
+<div class="app">
+<div class="header">
+  <h1>삿포로(홋카이도) 가족 여행 ✈️</h1>
+  <p>5월 22일(금) — 5월 25일(월)</p>
+</div>
+<div class="tabs">
+  <button class="tab active" onclick="sd(0)">Day 1<span class="tab-date">5/22 금</span></button>
+  <button class="tab" onclick="sd(1)">Day 2<span class="tab-date">5/23 토</span></button>
+  <button class="tab" onclick="sd(2)">Day 3<span class="tab-date">5/24 일</span></button>
+  <button class="tab" onclick="sd(3)">Day 4<span class="tab-date">5/25 월</span></button>
+</div>
+<div class="content">
+<div class="dp active" id="dp0">
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">07:00</span><span class="sec-ttl">집에서 출발 🏠</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">짐 챙겨서 집에서 출발</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">07:00 – 08:00</span><span class="sec-ttl">집 → 인천공항 제2터미널(T2) 🚕</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">택시로 이동<br>
+집 → 택시 탑승 → 인천공항 제2터미널(T2) 3층 출국장</div>
+<div class="tip">💡 출국할 때 3층에서 내려야 바로 체크인 카운터로 이동할 수 있다<br>
+1층에 내리면 엘리베이터나 에스컬레이터 타고 3층까지 올라가야 해서 번거롭다</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">08:00 – 09:10</span><span class="sec-ttl">인천공항 제2터미널(T2) 도착 & 출국 수속</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="sub-sec"><div class="sub-ttl">1. 체크인 카운터 찾기</div>
+<div class="bt">제2터미널(T2) → 대한항공 카운터로 이동</div></div>
+<div class="sub-sec"><div class="sub-ttl">2. 탑승 수속 & 수하물 위탁</div>
+<div class="bt">여권 + 항공권 제시<br>
+캐리어 등 부친 짐 맡기기<br>
+출발 1시간 전(09:35)이면 수하물 위탁 마감<br>
+08:00 도착이면 여유 있게 바로 카운터로</div></div>
+<div class="card"><div class="cname">부쳐야 하는 짐 (수하물 위탁)</div>
+<div class="mi">캐리어 (대형 짐)</div>
+<div class="mi">100ml 초과 액체류 (샴푸, 화장품 등)</div>
+<div class="mi">날카로운 물건 (가위, 칼 등)</div></div>
+<div class="card"><div class="cname">부치면 안 되는 짐 (기내 반입)</div>
+<div class="mi">여권, 지갑, 핸드폰</div>
+<div class="mi">보조배터리, 노트북 (배터리류는 무조건 기내)</div>
+<div class="mi">카메라</div>
+<div class="mi">100ml 이하 액체류 (지퍼백에 담아서)</div>
+<div class="mi">귀중품</div>
+<div class="mi">비행기 안에서 먹을 간식</div></div>
+<div class="sub-sec"><div class="sub-ttl">3. 출국 심사 & 보안 검색대 통과</div>
+<div class="bt">여권 + 탑승권 제시 후 보안 통과<br>
+주말·성수기엔 줄 길 수 있으니 서두르기</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">09:10 – 09:30</span><span class="sec-ttl">자유시간</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="sub-sec"><div class="sub-ttl">1. 환전 (미리 안 했거나 모자르면)</div>
+<div class="bt">공항 내 환전소에서 엔화 환전</div>
+<div class="warn">⚠️ 시내 환전보다 환율 불리하니 가능하면 미리 해두기</div></div>
+<div class="sub-sec"><div class="sub-ttl">2. 면세점 쇼핑 (여유 있으면)</div>
+<div class="bt">T2 면세점 구경 (화장품, 주류, 과자 등)</div></div>
+<div class="sub-sec"><div class="sub-ttl">3. 화장실</div>
+<div class="bt">게이트 이동 전에 반드시 들르는 걸 추천</div>
+<div class="tip">💡 비행기 이륙 후 벨트 사인이 꺼질 때까지 (약 30~40분) 화장실 이용이 어렵기 때문</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">09:30 – 09:50</span><span class="sec-ttl">탑승 게이트 이동 & 대기</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">대한항공 KE765 / Boeing 777-300 (338석) / 일반석<br>
+탑승 게이트로 이동 → 탑승 시작<br>
+게이트 번호는 탑승권에 표시됨<br>
+T2는 규모가 크니 게이트까지 이동 시간 10~15분 여유두기</div>
+<div class="warn">⚠️ 탑승 마감은 비행기 출발 30~40분 전<br>
+10:35 출발 기준 → 09:55~10:05 마감<br>
+늦어도 09:50까지는 게이트 도착할 것</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">10:35 – 13:25</span><span class="sec-ttl">한국 인천 → 일본 삿포로 이동 (비행기) ✈️</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">한국 인천 → 일본 삿포로<br>
+비행기로 이동</div>
+<div class="card"><div class="cname">기내식 — 브런치</div>
+<div class="mi">샐러드 (고구마 샐러드)</div>
+<div class="mi">주요리 (토마토 허브소스의 치킨스튜)</div>
+<div class="mi">디저트 (파인애플)</div>
+<div class="mi">빵</div>
+<div class="tip">💡 정해진 메뉴로 1회 제공</div></div>
+<div class="card"><div class="cname">주류 및 음료</div>
+<div class="mi">맥주 (아사히 / 카스)</div>
+<div class="mi">주스 (오렌지 / 파인애플 / 토마토 / 구아바)</div>
+<div class="mi">탄산음료 (콜라 / 콜라 제로 / 스프라이트 / 탄산수)</div>
+<div class="mi">차 (녹차 / 홍차 / 캐모마일)</div>
+<div class="mi">커피 (커피 / 디카페인)</div>
+<div class="tip">💡 무료로 계속 추가 요청 가능</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">13:25 – 14:30</span><span class="sec-ttl">일본 삿포로 신치토세 공항 도착 & 입국 수속</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">입국 수속 및 짐 찾기</div>
+<div class="sub-sec"><div class="sub-ttl">1. 입국 심사</div>
+<div class="bt">여권 제시 후 입국 심사대 통과<br>
+줄 길 수 있으니 여유 두기</div>
+<div class="tip">💡 Visit Japan Web 사전 등록하면 빠르게 통과 가능</div></div>
+<div class="sub-sec"><div class="sub-ttl">2. 수하물 수취</div>
+<div class="bt">짐 찾기 컨베이어 벨트에서 캐리어 찾기<br>
+탑승권 편명(KE765) 확인 후 해당 벨트로 이동</div></div>
+<div class="sub-sec"><div class="sub-ttl">3. 세관 신고</div>
+<div class="bt">신고할 물건 없으면 그냥 통과<br>
+신고 물건 있으면 세관 신고서 작성 후 제출</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">14:30 – 14:40</span><span class="sec-ttl">점심 식사하러 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">국제선 → 국내선 터미널 3층 이동<br>
+짐 들고 점심 식사하러 이동<br>
+국제선에서 도보(무빙워크 포함)로 약 5~10분</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">14:40 – 16:10</span><span class="sec-ttl">삿포로 신치토세 공항에서 점심 식사 & 디저트 🍜</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">라멘, 소프트아이스크림</div>
+
+<div class="sub-ttl" style="margin-top:4px">식사</div>
+<div class="card"><div class="cname">홋카이도 라멘 도장 (北海道ラーメン道場) <span class="bdg bdg-b">국내선 터미널 3층</span></div>
+<div class="cmeta">홋카이도 인기 라멘 가게 10곳이 한데 모인 라멘 골목</div>
+
+<div class="sub-ttl" style="margin-top:12px">■ 에비소바 이치겐 (えびそば 一幻)</div>
+<div class="cmeta">영업: 09:00–20:30 (라스트오더 20:30)<br>
+예약: 불가 / 웨이팅 보통 10~30분<br>
+줄 길기로 가장 유명한 곳</div>
+<div class="bt">단새우 머리를 장시간 고아 만든 진한 새우 육수<br>
+새우향이 강렬하고 중독성 있는 맛<br>
+삿포로 본점보다는 대기 짧은 편</div>
+<div class="sub-ttl" style="margin-top:8px">추천 메뉴</div>
+<div class="mi">새우소금라멘 에비시오(1,155엔) : 해산물 풍미 가장 깔끔</div>
+<div class="mi">새우미소라멘 에비미소(1,155엔) : 진하고 깊은 맛</div>
+<div class="mi">새우간장라멘 에비쇼유(1,155엔) : 새우향 가장 살아있음</div>
+<div class="bt" style="margin-top:6px">※ 주문 시 면 굵기 선택 가능 (굵은 면 추천)</div>
+<div class="tip">💡 라멘 도장 입구에서 가장 먼저 눈에 띄는 가게<br>
+줄이 너무 길면 케야키로 이동 추천</div>
+
+<div class="sub-ttl" style="margin-top:14px">■ 케야키 (けやき)</div>
+<div class="cmeta">영업: 10:00–20:30<br>
+예약: 불가 / 웨이팅 적거나 없음</div>
+<div class="bt">삿포로 스스키노 본점을 둔 된장 라멘의 명가<br>
+3가지 된장을 블렌딩한 진하고 깊은 미소 국물<br>
+라멘 도장 가장 안쪽에 위치해 상대적으로 한산</div>
+<div class="sub-ttl" style="margin-top:8px">추천 메뉴</div>
+<div class="mi">미소라멘(870엔) : 시그니처, 삿포로 된장의 정석</div>
+<div class="mi">콘버터라멘(1,100엔) : 달콤하고 고소함</div>
+<div class="mi">게살라멘 카니카니(1,500엔) : 공항 한정 메뉴</div>
+<div class="mi">매운미소라멘 : 매운 거 좋아하면 추천</div>
+<div class="tip">💡 라멘 도장 안쪽 끝에 위치<br>
+이치겐 줄이 길 때 좋은 대안, 회전율 빠른 편</div></div>
+
+<div class="sub-ttl" style="margin-top:14px">디저트</div>
+<div class="card"><div class="cname">키노토야 (KINOTOYA / きのとや) <span class="bdg bdg-b">국내선 터미널 2층</span></div>
+<div class="cmeta">영업: 08:00–20:00<br>
+예약: 불필요 (테이크아웃 형태)<br>
+라멘 먹고 에스컬레이터로 한 층 내려가기</div>
+<div class="bt">홋카이도산 신선한 우유를 사용한 소프트아이스크림 전문점<br>
+삿포로 대표 양과자 브랜드 (창업 40년)<br>
+치즈 타르트, 쿠키 등 기념품 구매도 가능<br>
+신치토세 공항 소프트아이스크림 총선거 6년 연속 1위 (2025년 기준)</div>
+<div class="sub-ttl" style="margin-top:8px">추천 메뉴</div>
+<div class="mi">극상 우유 소프트(540엔) : 홋카이도산 마스카포네 블렌딩, 총선거 6연패 1위</div>
+<div class="mi">말차 소프트(미확인) : 공항 한정 메뉴</div>
+<div class="mi">갓 구운 치즈 타르트(216엔) : 공항 직원 자비로도 사고 싶은 기념품 1위</div>
+<div class="mi">갓 구운 블루베리 치즈 타르트(216엔) : 공항 한정 메뉴</div>
+<div class="mi">삿포로 농학교 쿠키(470엔/4개입 · 950엔/8개입 · 1,800엔/16개입) : 여행 기념품으로 인기</div>
+<div class="tip">💡 소프트아이스크림은 서서 바로 먹는 테이크아웃, 줄 있어도 10분 내외<br>
+💡 치즈 타르트는 기념품으로도 추천, 1일 4,500개 이상 팔리는 날도 있음<br>
+💡 공항 2층에 키노토야 매장이 두 곳 나란히 있음 (도보 10초 거리)<br>
+&nbsp;&nbsp;&nbsp;· 키노토야 신치토세 공항점 → 소프트아이스크림, 치즈 타르트<br>
+&nbsp;&nbsp;&nbsp;· 삿포로 농학교 팩토리점 → 애플파이, 치즈케이크, 밀크쿠키 등<br>
+&nbsp;&nbsp;&nbsp;헷갈리지 않도록 주의</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">16:10 – 17:00</span><span class="sec-ttl">삿포로 신치토세 공항 → 삿포로역 이동 🚇</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">JR기차 또는 공항리무진 이용</div>
+<div class="card"><div class="cname">■ JR 쾌속 에어포트 <span class="bdg bdg-g">추천</span></div>
+<div class="sub-ttl" style="margin-top:10px">탑승 방법</div>
+<div class="bt">신치토세공항역 (국내선 터미널 지하) → JR 개찰구 → 쾌속 에어포트 삿포로 방면 탑승 → 삿포로역 하차 (종점)</div>
+<div class="sub-ttl" style="margin-top:10px">소요시간 & 요금</div>
+<div class="bt">약 37~40분 / 1,150엔 (15분 간격 운행, 삿포로역이 종점이라 그냥 끝까지 타면 됨)</div>
+<div class="sub-ttl" style="margin-top:10px">주의사항</div>
+<div class="bt">국제선 터미널에서 국내선 터미널까지 무빙워크 포함 약 5~10분 이동 후 탑승<br>
+IC카드 있으면 태그, 없으면 자동발매기에서 1,150엔 티켓 구매<br>
+짐 많으면 지정석(우유니시트) 예약 가능 (520엔 추가), 캐리어 보관 공간 넓음</div>
+<div class="tip">💡 가족 4인이면 지정석 예약 추천, 성수기엔 자유석 만석될 수 있음</div></div>
+<div class="card"><div class="cname">■ 공항리무진버스</div>
+<div class="sub-ttl" style="margin-top:10px">탑승 방법</div>
+<div class="bt">국제선 터미널 1층 출구 → 리무진버스 승강장 → 삿포로역 방면 버스 탑승 → 삿포로역 앞 하차</div>
+<div class="sub-ttl" style="margin-top:10px">소요시간 & 요금</div>
+<div class="bt">약 70~80분 / 1,100엔 (교통 상황에 따라 더 걸릴 수 있음)</div>
+<div class="sub-ttl" style="margin-top:10px">주의사항</div>
+<div class="bt">국제선 터미널 1층에서 바로 탑승 가능, JR보다 접근성 좋음<br>
+짐을 화물칸에 실어줘서 캐리어 관리 편함<br>
+교통 체증 시 90분 이상 걸릴 수 있음, 저녁 시간대는 특히 주의<br>
+삿포로역 외에 오도리, 스스키노 등 시내 주요 호텔 앞 정차 노선도 있으니 확인할 것</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">17:00 – 17:20</span><span class="sec-ttl">삿포로역 → 호텔 이동 🚇</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">지하철 이동</div>
+<div class="card"><div class="cname">■ 지하철 <span class="bdg bdg-g">추천</span></div>
+<div class="bt">삿포로역 → 지하철 난보쿠선 또는 도호선 → 오도리역 하차 → 23번 출구로 나오면 바로 호텔<br>
+소요시간 약 5분, 요금 210엔<br>
+캐리어 있으니까 지하철이 가장 편하다</div></div>
+<div class="card"><div class="cname">■ 도보</div>
+<div class="bt">삿포로역에서 오도리 방향으로 도보 약 15분<br>
+캐리어 끌고 걷기엔 조금 부담스러울 수 있다</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">17:20 – 18:10</span><span class="sec-ttl">호텔 체크인 (더 로열 파크 캔버스) 🏨</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">짐 풀고 휴식</div>
+<div class="card"><div class="cname">더 로열 파크 캔버스 삿포로 오도리 공원</div>
+<div class="cmeta">위치: 지하철 오도리역 23번 출구 바로 앞 (삿포로 TV타워 정면 / 오도리 공원 맞은편)<br>
+주소: 1 Chome-12 Odorinishi, Chuo Ward, Sapporo, Hokkaido 060-0042 일본<br>
+전화: +81 11-208-1555<br>
+체크인: 15:00 / 체크아웃: 11:00</div></div>
+<div class="sub-sec"><div class="sub-ttl">어메니티 & 준비 시설</div>
+<div class="bt">와이파이: 객실 및 호텔 전체 무료 무선 인터넷 제공<br>
+기본 세면용품, 휴지, 샤워가운, 잠옷, 헤어드라이어, 전기 주전자, 컵, 미니 냉장고, 옷걸이, 슬리퍼, 금고 등 제공<br>
+수건: 매번 새로 채워주지만 부족하면 2층에서 수령 가능<br>
+생수: 2층 로비에서 필요한 만큼 받을 수 있고 다른 시간도 층에 비치된 디스펜서를 통해 음수 가능<br>
+객실과 로비에 LP 플레이어 비치</div></div>
+<div class="sub-sec"><div class="sub-ttl">객실 뷰</div>
+<div class="bt">오도리 공원 + TV타워 정면 뷰<br>
+낮은 층은 나무가 눈앞에 → 도심 속 숲 느낌<br>
+높은 층은 탁 트인 공원 전경<br>
+TV가 없지만 창밖 오도리 공원 뷰가 메인인 객실 콘셉트</div>
+<div class="warn">⚠️ 방에서 흡연 불가</div></div>
+<div class="sub-sec"><div class="sub-ttl">객실 청소 스킵 쿠폰 💰</div>
+<div class="bt">위치: 문 앞 표시 → 2층 프런트에서 쿠폰 수령<br>
+방법: 아침에 외출 전(오후 2시 전까지) 문 앞에 청소 안한다는 표시 걸어두기<br>
+→ 객실 문 사이에 안내문 꽂아줌 → 그거 들고 2층 프런트 가면 500엔 쿠폰 수령 → 2층 라운지 음료 구매 시 사용 (500엔 초과분은 차액 지불)</div>
+<div class="tip">💡 2인실 2개 × 2박 = 최대 쿠폰 4개 (2,000엔/약 2만원) 수령 가능</div>
+<div class="warn">⚠️ 오후 2시 전까지 표시 안 하면 해당일 쿠폰 못 받음, 청소 원하면 그냥 패스</div></div>
+<div class="sub-sec"><div class="sub-ttl">무료 이용 가능 시설</div>
+<div class="card"><div class="cname">호텔 로비 & 셀프 어메니티 바</div>
+<div class="cmeta">위치: 2층 (1층은 레스토랑 KAMUY) · 운영: 24시간<br>
+칫솔, 치약, 빗, 클렌징젤, 클렌징폼, 토너, 로션, 마스크팩, 면봉과 솜, 면도칼, 목욕타월, 티백, 생수 등 무료 제공<br>
+(Canvas Pick Up Box에서 필요한 것만 가져가면 됨)</div>
+<div class="tip">💡 체크인 후 2층 로비 들러서 필요한 것 먼저 챙기기</div></div>
+<div class="card"><div class="cname">짐 보관 서비스</div>
+<div class="cmeta">위치: 2층 프런트 · 운영: 24시간<br>
+체크인 전 / 체크아웃 후 무료 보관</div></div>
+<div class="card"><div class="cname">루프탑 테라스 ⭐ 추천</div>
+<div class="cmeta">위치: R층 (최상층)<br>
+운영: 07:00~23:00 (연중) / 루프탑 바는 4월~10월만 운영</div>
+<div class="bt">삿포로 TV타워 정면 뷰<br>
+오도리 공원 탁 트인 전경<br>
+소파, 텐트, 화덕 설치<br>
+음료·맥주 구매(유료) 없이 야경 감상·사진 촬영만도 가능(무료)</div>
+<div class="tip">💡 저녁 귀가 후 올라가면 TV타워 야경 분위기 최고<br>
+💡 가족사진 포토존으로 딱</div></div>
+<div class="card"><div class="cname">책 & LP 대여</div>
+<div class="cmeta">위치: 2층 라운지 · 운영: 24시간 (추정)<br>
+다양한 장르 LP판 & 책 무료 대여<br>
+객실에 LP 플레이어 + 우드 스피커 비치</div>
+<div class="warn">⚠️ LP 플레이어 작동 안 될 시 프런트 문의</div>
+<div class="tip">💡 취향대로 LP 골라서 방에서 음악 들으며 쉬기<br>
+💡 TV 없는 객실이라 음악이 메인 엔터테인먼트</div></div>
+<div class="card"><div class="cname">DJ 타임</div>
+<div class="cmeta">위치: 2층 로비 라운지 · 운영: 매주 금·토 저녁 (시간 현장 확인)<br>
+라이브 디제잉 + 라운지에서 음료 즐기기<br>
+파티 분위기 아닌 편안하고 아늑한 분위기<br>
+음료 주문은 유료</div>
+<div class="tip">💡 5월 22일(금), 23일(토) 모두 해당! 저녁 돌아와서 한번 들러보기 추천</div></div>
+<div class="card"><div class="cname">갤러리 플로어 아트 전시</div>
+<div class="cmeta">위치: 3층 & 8층 (갤러리 플로어) · 운영: 24시간 (투숙객 자유 관람)<br>
+홋카이도 지역 아티스트 작품 전시<br>
+객실 오가는 길에 자연스럽게 구경 가능</div></div></div>
+<div class="sub-sec"><div class="sub-ttl">주변 접근성</div>
+<div class="bt">오도리 공원 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;도보 1분 (바로 앞)<br>
+삿포로 TV타워 &nbsp;&nbsp;도보 1분 (정면)<br>
+삿포로 시계탑 &nbsp;&nbsp;&nbsp;도보 5분<br>
+타누키코지 상점가 &nbsp;도보 4~5분<br>
+스스키노역 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;도보 10~15분<br>
+삿포로역 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;지하철 1정거장 (3분) or 도보 15분</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">18:10 – 18:30</span><span class="sec-ttl">호텔 → 식당 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">호텔(더 로열 파크 캔버스 삿포로 오도리 공원) → 식당(생람 징기스칸 아라타 나루 본즈 스스키노 본점) 이동</div>
+<div class="card"><div class="cname">■ 지하철</div>
+<div class="bt">식당이 스스키노 사거리 중심가(3초메)에 위치해 있어, 난보쿠선을 타고 이동하는 것이 가장 직관적이고 편리<br>
+출발역: 오도리역 (녹색 라인, 난보쿠선)<br>
+도착역: 스스키노역 (오도리역에서 1정거장 / 약 2분 소요)<br>
+상세 경로: 스스키노역 3번 출구로 나오면 식당까지 도보 1분 거리<br>
+(3번 출구로 나와 닛카 아저씨 전광판 뒤편 골목의 'No.1 그린빌딩 1층'으로 진입)</div></div>
+<div class="card"><div class="cname">■ 도보</div>
+<div class="bt">호텔에서 식당까지 약 850m 거리로, 도보 약 12~15분 소요<br>
+지상 이동: 호텔에서 나와 TV타워를 등지고 스스키노 방향으로 직진<br>
+걷다 보면 스스키노 사거리의 닛카 아저씨 전광판 바로 근처에 식당이 있기 때문에, 닛카 아저씨 앞에서 인증샷을 찍고 바로 식당으로 들어가기 완벽한 동선<br>
+지하 이동 (폴 타운): 날씨가 안 좋다면 오도리역에서 지하 상가 '폴 타운(Pole Town)'을 따라 끝까지 걷기<br>
+스스키노역 3번 출구 방향 표시를 보고 지상으로 올라오면 바로 식당 근처</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">18:30 – 20:00</span><span class="sec-ttl">저녁 식사 (징기스칸) 🍖</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">저녁 식사 (징기스칸)</div>
+<div class="card"><div class="cname">생람 징기스칸 아라타 나루 본즈 스스키노 본점 (生ラムジンギスカン新なるぼんず すすきの本店) <span class="bdg bdg-g">예약 완료</span></div>
+<div class="cmeta">주소: 삿포로시 추오구 미나미4조 니시3초메 3 No.1 그린빌딩 1F<br>
+이동: 지하철 난보쿠선 스스키노역 3번 출구 도보 1분 / 닛카 아저씨 전광판에서 도보 약 1~2분 / 더 로열 파크 캔버스에서 도보 약 12~15분<br>
+전화: +81 11-206-1015<br>
+영업: 매일 17:00–23:30 (라스트오더 23:00)<br>
+가격대: 1인 3,000~6,000엔<br>
+결제: 카드 가능 (VISA, Master, JCB 등) / 전자화폐 가능</div>
+<div class="bt">구글 평점 4.9점, 리뷰 1,800개가 넘는 스스키노 최고의 대세 징기스칸 맛집<br>
+실내 전 좌석 금연으로 담배 연기 걱정 없이 가족 모두가 쾌적하게 식사 가능<br>
+냉동하지 않은 최상급 프리미엄 '생 양고기'만 사용하여 잡내가 없고 육즙이 가득함<br>
+에너지 넘치고 친절한 직원들의 서비스와 깔끔하고 세련된 매장 분위기<br>
+비교적 신생 업장답게 환기 시스템이 우수하여 옷에 냄새가 덜 배는 장점</div>
+<div class="sub-ttl" style="margin-top:12px">추천 메뉴</div>
+<div class="mi">생 람(生ラム) : 두툼하고 부드러운 식감이 압도적인 이 집의 대표 시그니처</div>
+<div class="mi">람 숄더 로스(ラム肩ロース) : 고소한 마블링과 깊은 풍미의 밸런스가 일품</div>
+<div class="mi">네기시오 람(葱塩ラム) : 알싸하고 감칠맛 나는 파 소금 양념을 얹어 먹는 별미</div>
+<div class="mi">야채(野菜) : 양고기 기름을 머금어 달달하고 고소하게 구워지는 필수 채소</div>
+<div class="mi">노미호다이(주류 무제한) : 생맥주, 하이볼 등을 가성비 좋게 마음껏 즐기고 싶을 때 추천</div>
+<div class="tip">💡 전 좌석 금연 매장이라 부모님이나 자녀와 함께 방문하기에 최고의 선택지<br>
+💡 닛카 아저씨 사거리와 아주 가까운 초역세권이라 식사 전후 동선 짜기에 완벽<br>
+💡 현지인과 관광객 모두에게 인기가 폭발적인 핫플이므로 예약 시간에 맞춰 정시 방문 권장<br>
+💡 원육 자체의 신선도가 훌륭한 곳이니 첫 점은 소금이나 와사비만 살짝 찍어 드시길 추천</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">20:00 – 21:30</span><span class="sec-ttl">휴식 & 쇼핑</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl"><strong>[ 동선 요약 ]</strong><br>
+식당 → 닛카 아저씨 → 코코노 스스키노 → 사츠도라 → 메가 돈키호테<br>
+전 구간 반경 300m 이내, 도보 15~25분으로 모두 연결<br>
+체력 소모 적고 24시간 영업 돈키호테가 마지막이라 시간 여유 충분<br>
+만약 쇼핑이 길어질 것 같으면 쇼핑 중간에 디저트(아이스크림)부터 먹기<br>
+시간 없으면 사츠도라는 패스</div>
+
+<div class="card"><div class="cname">STEP 1 · 닛카 아저씨 전광판</div>
+<div class="cmeta">위치: 스스키노역 2번 출구 맥도날드 앞이 사진 베스트 포인트 (식당에서 나오면 바로 앞)</div>
+<div class="bt">
+삿포로·스스키노의 상징적 랜드마크<br>
+홋카이도 위스키 브랜드 닛카의 마스코트 대형 전광판<br>
+밤 8시 이후 조명이 화려하게 들어와 사진 찍기 가장 좋은 시간<br>
+포토팁: 삿포로 노면전차가 지나는 길이라 전차와 함께 찍으면 인생샷, 타이밍 맞춰 기다렸다가 전차 지나갈 때 셔터</div></div>
+
+<div class="card"><div class="cname">STEP 2 · 코코노 스스키노 (COCONO SUSUKINO)</div>
+<div class="cmeta">위치: 닛카 아저씨 전광판 대각선 맞은편 건물 (도보 1분)<br>
+영업: 11:00–21:00 (21시 전에 입장)</div>
+<div class="bt">2023년 말 오픈한 복합 쇼핑몰, 시설 매우 깨끗하고 세련됨<br>
+
+층별 안내<br>
+· 지하 2층: 현지 식재료·간식 마트, 홋카이도 먹거리 구경하기 좋음<br>
+· 지하 1층: 홋카이도 특산물·기념품 '홋카이도 사계 마르쉐', 기념품 쇼핑 추천<br>
+· 1~2층: 홋카이도 한정 굿즈, 세련된 잡화 매장<br>
+· 2층 테라스: 닛카 아저씨 전광판을 눈높이 정면으로 볼 수 있는 숨은 포토 명당, 꼭 올라가 볼 것</div>
+
+<div class="sub-ttl" style="margin-top:12px">시키 마르쉐 코코노스스키노점</div>
+<div class="cmeta">위치: 코코노 스스키노 지하 1층 · 영업: 10:00~21:00</div>
+<div class="bt">홋카이도산 로컬 식재료/전국 맛있는 식자재를 모아둔 고급 편집숍</div>
+<div class="tip">💡 시키 마르쉐는 면세(Tax-Free)가 가능하므로 계산 시 여권을 꼭 지참하기</div>
+<div class="sub-ttl" style="margin-top:10px">쇼핑 추천 품목</div>
+<div class="cat-lbl">입구 근처 조리/테이크아웃 코너</div>
+<div class="mi">프레트 홋카이도 버터 Pret(낱개 약 200~300엔대) : 홋카이도산 버터를 듬뿍 사용한 '앙버터 쿠키 샌드'가 시그니처, 갓 구운 상태로 판매</div>
+<div class="cat-lbl">매장 정면 메인 매대 (기념품/과자 코너)</div>
+<div class="mi">오도리공원 오카키(6봉입 약 800엔대) : 요시미 브랜드 '오! 야키토우키비', 옥수수 알갱이가 통째로 들어간 짭짤하고 고소한 삿포로 대표 옥수수 과자</div>
+<div class="mi">영하 41도 빙점하 41도(7개입 약 800엔대) : 아사히카와의 역대 최저 기온을 기념해 만든 과자, 아몬드 슬라이스와 화이트 초코, 웨이퍼가 어우러진 바삭하고 고급스러운 식감</div>
+<div class="cat-lbl">중앙 가공식품 / 라멘 코너</div>
+<div class="mi">에비소바 이치겐 밀키트(약 800~900엔) : 삿포로 줄 서서 먹는 맛집 '이치겐'의 맛을 재현한 라멘 세트, 진한 새우 머리 육수 베이스의 스프와 면 포함</div>
+<div class="mi">과립형 시지미(재첩)(약 500~700엔) : 홋카이도산 재첩 추출물 분말/과립 형태, 미소시루에 한 티스푼 넣으면 감칠맛 폭발, 해장용으로 인기</div>
+<div class="cat-lbl">류게츠(柳月) 전용 브랜드 코너</div>
+<div class="mi">류게츠 멜론 바움쿠헨(1박스 약 780엔) : 겉면은 멜론 껍질 무늬, 속은 달콤한 멜론 향이 가득한 바움쿠헨 (5월 말~6월부터 순차 출시)</div>
+<div class="cat-lbl">벽면 로컬 베이커리 / 전통 간식 코너</div>
+<div class="mi">양갱빵 요칸판(약 200~300엔) : 홋카이도에서만 볼 수 있는 독특한 빵, 단팥빵 위에 얇게 펼친 양갱을 코팅하고 가운데 휘핑크림을 넣은 달콤한 로컬 빵 (유통기한 2~3일로 매우 짧으니 현장에서 맛보거나 귀국 직전에 구매 권장)</div>
+<div class="mi">키비 당고(개당 약 150~200엔) : 홋카이도 개척 시대부터 먹던 전통 간식, 수수(키비)로 만든 쫀득한 식감의 당고, 기본·흑당·사케 맛 등</div>
+
+<div class="sub-ttl" style="margin-top:14px">다이이치 슈퍼마켓 (Daiichi)</div>
+<div class="cmeta">위치: 코코노 스스키노 지하 2층 · 영업: 10:00~21:00</div>
+<div class="bt">삿포로 현지인들이 장을 보는 대형 마트<br>
+식료품과 생활 과자류는 돈키호테보다 오히려 종류가 더 많고 저렴할 수 있다<br>
+신용카드 결제가 잘 되니 안심하고 쇼핑하기<br>
+일반 동네 슈퍼마켓이기 때문에 면세 혜택이 제공되지 않을 가능성이 높다</div>
+<div class="sub-ttl" style="margin-top:10px">쇼핑 추천 품목</div>
+<div class="cat-lbl">안쪽 냉장 조미료 코너</div>
+<div class="mi">타마루야 혼와사비(약 500~600엔대) : 시즈오카산 생와사비를 사용하여 향과 식감이 살아있는 프리미엄 튜브 와사비, 돈키호테보다 재고가 확실하며 반드시 냉장 진열대에서 찾아야 함</div>
+<div class="mi">야마야 멘타이 마요네즈(약 500엔대) : 명란 모자 캐릭터 제품, 슈퍼마켓 냉장 코너 혹은 소스 매대에서 판매</div>
+<div class="cat-lbl">상온 조미료 / 소스 코너</div>
+<div class="mi">모모야 라유(약 300~400엔대) : '먹는 라유'의 원조, 밥 위에 바로 얹어 먹는 고추기름 양념</div>
+<div class="mi">소미 시오다래(약 400~500엔대) : 고기 구이, 야채 볶음 등에 만능으로 쓰이는 감칠맛 강한 소금 소스, 양배추에 뿌리기만 하면 이자카야 기본 안주 맛이 나는 마법의 소금 소스</div>
+<div class="mi">미쯔칸 유자 폰즈(약 300~400엔대) : 상큼한 유자 향이 진해 샤브샤브나 튀김 찍어 먹기에 최고</div>
+<div class="mi">TKG 간장계란소스(약 599엔) : 계란간장밥 전용 간장으로 감칠맛과 단맛의 조화가 일품</div>
+<div class="cat-lbl">일반 과자 코너</div>
+<div class="mi">자가리코(약 100~130엔) : 일본을 대표하는 바삭한 식감의 감자 스틱 과자, 샐러드맛·치즈맛·감자버터맛</div>
+<div class="mi">베이크 크리미 치즈(약 299엔) : 겉은 살짝 구워져서 바삭한데 입안에 넣는 순간 사르르 녹으면서 진하고 부드러운 치즈케이크 맛</div></div>
+
+<div class="card"><div class="cname">STEP 3 · 사츠도라 (SATSUDORA) 타누키코지 5초메점</div>
+<div class="cmeta">위치: 타누키코지 5초메 상점가 내, 메가 돈키호테에서 도보 약 2분<br>
+영업: 09:00~23:58<br>
+규모: 지상 1층~3층, 삿포로 내 사츠도라 매장 중 최대 규모이자 가장 쾌적함</div>
+<div class="bt">홋카이도에만 있는 로컬 드럭스토어, 현지인 애칭 '사츠도라'<br>
+홋카이도 한정 상품과 PB 자체 브랜드 상품이 풍부함<br>
+(시간 없으면 사츠도라는 패스)</div>
+<div class="tip">💡 혜택: 면세 10% + 카카오톡 쿠폰 5% 중복 할인 필수 (여권 지참)<br>
+💡 EZO 포인트 카드는 220엔당 1포인트 적립 가능, 카카오톡에서 사츠도라 쿠폰 다운로드 가능</div>
+<div class="sub-ttl" style="margin-top:10px">쇼핑 추천 품목</div>
+<div class="cat-lbl">홋카이도 한정 식품·과자</div>
+<div class="mi">사츠도라 PB 홋카이도 우유 캔디 : 사츠도라에서만 파는 버전</div>
+<div class="mi">홋카이도 한정 과자류(시로이 코이비토, 마루세이 버터샌드 등) : 편의점보다 저렴하게 구매 가능한 경우 있음</div>
+<div class="cat-lbl">의약품 코너</div>
+<div class="mi">비오레 쿨링 미스트(약 600~700엔 / 120ml) : 뿌리는 즉시 피부 온도를 -10°C 낮춰주는 냉각 미스트, 휴대 및 사용 편리, 미스트 타입</div>
+<div class="mi">비오레 냉각티슈(약 350~450엔 / 20매입) : 한 장으로 온몸의 땀과 끈적임을 닦아내는 냉각 시트, 도톰하고 부드러운 재질, 청량감 지속</div>
+<div class="cat-lbl">안약/인공눈물</div>
+<div class="mi">로토 디지아이(약 700~900엔) : 렌즈용, PC·디지털 피로, 청량감, 방부제 첨가, 렌즈 O</div>
+<div class="mi">V 로토 프리미엄 파란색(1,650엔 / 15ml) : 오리지널, 12종 유효성분, 피로·각막손상·충혈·가려움, 청량감 강함, 방부제 첨가, 렌즈 O</div>
+<div class="mi">V 로토 프리미엄 초록색(1,650엔 / 15ml) : 모이스처, 12종 유효성분, 안구건조증 특화, 보습력·촉촉·수분공급, 청량감 약함, 방부제 첨가, 렌즈 O</div>
+<div class="mi">V 로토 드라이아이 프리미엄(1,500엔 / 15ml) : 안구건조증, 오일리·촉촉·묵직한 보습막, 방부제 첨가, 청량감 약함, 렌즈 X (안약 매대 상단 위치, 돈키호테보다 재고 넉넉)</div>
+<div class="mi">산텐 소프트산티아 빨간색(800엔) : 모든 렌즈용 국민 인공눈물, 청량감 없음, 수시 사용 가능, 무방부제, 렌즈 O</div>
+<div class="mi">산텐 히아레인 S(880엔 / 5ml) : 안구건조증, 히알루론산 강력 보습, 청량감 없음, 방부제 첨가, 렌즈 O</div>
+<div class="mi">산텐 히아레인 S 미니 일회용(약 980~1,100엔 / 0.3ml × 10개) : 안구건조증, 히알루론산 강력 보습, 청량감 없음, 무방부제, 렌즈 O</div>
+<div class="cat-lbl">파스</div>
+<div class="mi">록소닌 S 파스(7매 / 소형 980엔·일반 1,780엔·대형 1,580엔) : 1일 1회(24시간) 부착, 최대 2장, 소염 진통, 쿨타입(파란색), 테이프타입</div>
+<div class="mi">록소닌 S 파프(7매 / 1,280엔) : 1일 1회(24시간) 부착, 최대 2장, 소염 진통, 수분 함유된 촉촉한 파프 타입</div>
+<div class="mi">로키사닌 EX 파스 : 록소닌 성분에 유효성분이 추가된 고기능성 통증 완화 파스</div>
+<div class="mi">록소닌 EX 겔(25g / 1,380엔) : 바르는 겔타입, 쿨타입, 빠른 건조 및 편리한 사용감, 1일 4~5회 도포 가능</div>
+<div class="mi">반테린코와 핫파스(12매 / 1,180엔) : 온감(따뜻한) 타입 파스, 혈액 순환 촉진 및 만성 통증 완화</div>
+<div class="mi">반테린코와 크리미 겔(10g 548엔 / 35g 1,380엔 / 60g 1,980엔) : 바르는 크림+겔 타입, 끈적임 없는 부드러운 발림성, 통증 및 염증 완화</div>
+<div class="cat-lbl">화장품 코너</div>
+<div class="mi">시세이도 엘릭서 레티놀 파워 링클 스무딩 크림 : ELIXIR 전용 매대, 일본 후생노동성 인증 주름 개선 레티놀 크림, 고가 라인이라 보통 카운터 뒤쪽이나 직원의 도움을 받아 구매하는 경우가 많음</div></div>
+
+<div class="card"><div class="cname">STEP 4 · 메가 돈키호테 타누키코지점 (MEGAドン·キホーテ UNY 狸小路店)</div>
+<div class="cmeta">위치: 타누키코지 상점가 내, 닛카 아저씨에서 도보 약 5분<br>
+영업: 24시간<br>
+규모: 지하 2층~지상 4층, 총 6층, 삿포로 규모 압도적 1위</div>
+<div class="sub-ttl" style="margin-top:10px">쇼핑 추천 품목</div>
+<div class="cat-lbl">4층 — 리빙 / 주방용품 코너</div>
+<div class="mi">노노지 캬베피 MAX 양배추 채칼(약 1,399엔) : 가볍게 슥슥 문지르면 돈가스집 양배추 채가 완성되는 품절 대란 아이템 (주방용품 코너에서 안 보이면 직원에게 사진 보여주기, 계산대 근처에 따로 빼두기도 함)</div>
+<div class="cat-lbl">2층 — 화장품 / 의약품 코너</div>
+<div class="mi">시세이도 엘릭서 레티놀 파워 링클 스무딩 크림 : 엘릭서 전용 매대, 눈가·입가 주름 개선으로 유명한 레티놀 크림 (고가 제품이라 별도 카운터나 유리장 안에 있을 수 있음)</div>
+<div class="mi">비오레 쿨링 미스트 (약 600~700엔 / 120ml)</div>
+<div class="mi">비오레 냉각티슈 (약 350~450엔 / 20매입)</div>
+<div class="mi">안약/인공눈물 : 로토 디지아이 · V 로토 프리미엄 파란색/초록색 · V 로토 드라이아이 프리미엄 · 산텐 소프트산티아 빨간색 · 산텐 히아레인 S · 산텐 히아레인 S 미니 일회용</div>
+<div class="mi">파스 : 록소닌 S 파스/파프 · 로키사닌 EX 파스 · 록소닌 EX 겔 · 반테린코와 핫파스/크리미 겔</div>
+<div class="cat-lbl">1층 혹은 지하 1층 — 식품 / 과자 코너</div>
+<div class="mi">요시미 옥수수 구운 과자(박스 기준 약 700~1,100엔대) : 삿포로 특산물 코너, 옥수수 알갱이가 씹히는 짭짤한 오카키 과자 (6봉입/10봉입 박스 단위)</div>
+<div class="mi">메론포키(약 800~1,000엔대) : 홋카이도 한정 제품 코너, 유바리 멜론 향이 진한 대형 사이즈 빼빼로</div>
+<div class="mi">베이크 크리미 치즈(약 299엔) : 겉은 살짝 구워져서 바삭한데 입안에 넣는 순간 사르르 녹으면서 진하고 부드러운 치즈케이크 맛</div>
+<div class="mi">자가리코(약 100~130엔) : 샐러드맛·치즈맛·감자버터맛</div>
+<div class="mi">가라쿠 치킨 스프카레(약 1,025엔) : 레토르트/간편식 코너, 삿포로 유명 맛집 'GARAKU'의 맛을 담은 닭다리가 통째로 든 스프카레 밀키트</div>
+<div class="cat-lbl">지하 1층 — 조미료 / 식료품 코너</div>
+<div class="mi">야마야 멘타이 마요네즈 300g(약 500~550엔) : 소스 코너, 매콤하고 고소하여 밥·빵 어디든 어울리는 명란 마요네즈 (빨간 갓 캐릭터)</div>
+<div class="mi">타마루야 혼와사비 : 지하 1층 냉장 식품 구역, '생와사비/튜브 양념'이 모여 있는 차가운 매대에 진열</div>
+<div class="mi">모모야 라유(약 359~389엔) : 마늘 후레이크가 씹혀 밥도둑으로 유명한 '먹는 라유'</div>
+<div class="mi">TKG 간장계란소스(약 599엔) : 계란간장밥 전용 간장으로 감칠맛과 단맛의 조화가 일품</div>
+<div class="mi">미쯔칸 유자 폰즈(약 300~400엔대) : 상큼한 유자 향이 진해 샤브샤브나 튀김 찍어 먹기에 최고</div>
+<div class="mi">소미 식품 야미츠키 캬베츠 시오다레(약 389~450엔) : 드레싱 코너, 양배추에 뿌리기만 하면 이자카야 기본 안주 맛이 나는 마법의 소금 소스</div>
+<div class="cat-lbl">지하 1층 — 냉동식품/아이스크림 냉동고</div>
+<div class="mi">아이스노미(약 100~130엔) : 동글동글한 구슬 모양의 과일 소르베 아이스크림, 포도·복숭아·멜론맛 등이 인기</div>
+<div class="tip">💡 세금 제외 5,000엔 이상 구매 시 소비세(10%) 면세 가능, 여권 반드시 지참<br>
+💡 의약품은 의약품 전용 계산대에서 먼저 결제 후 일반 상품과 합산해 면세 수속 (5층 면세 카운터)<br>
+💡 카카오톡에서 '돈키호테' 채널 친구 추가 → 할인 쿠폰 다운로드 가능<br>
+💡 24시간이라 쇼핑 마지막 일정으로 잡으면 시간 걱정 없이 느긋하게 가능</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">20:30 – 21:30</span><span class="sec-ttl">디저트 🍨</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">둘 중에 하나 선택<br>
+쇼핑 중간에 먹거나 쇼핑 후 섭취</div>
+
+<div class="card"><div class="cname">디저트 1 · 파르페·커피·술·사토 본점</div>
+<div class="cmeta">주소: 삿포로시 추오구 미나미1조 니시2초메 1-2 키NINARU빌딩 2·3층<br>
+(1층은 자매점 피스타치오 과자 전문점 '사토도 본점')<br>
+위치: 오도리 공원에서 도보 3~5분 / 메가 돈키호테에서 도보 5분 내외<br>
+※ 2024년 4월 이전, 타누키코지보다 오도리 공원 쪽에 가까움<br>
+전화: 011-233-3007<br>
+예약: 불가 (웨이팅 있는 편, 회전율 빠름)<br>
+영업: 월~목·일 13:00–익일 00:00 / 금·토 13:00–익일 01:00 / 연중무휴 (부정기 휴일 있음)</div>
+<div class="bt">삿포로 시메 파르페 문화의 원조이자 가장 유명한 원조 맛집<br>
+2016년 오픈, 이전 후 좌석 수 3배 확대<br>
+아이스크림·소프트크림·과자 등 파르페 재료 모두 수제 제작<br>
+1층 사토도 본점에서 피스타치오 과자·쿠마 모나카 등 기념품 구매 가능</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">소금 캐러멜과 피스타치오 파르페(1,200~1,500엔) : 시그니처, 압도적 1위</div>
+<div class="mi">딸기 쇼트케이크 파르페(1,200~1,500엔) : 계절 한정</div>
+<div class="mi">네르 드립 커피(600엔 내외) : 파르페와 궁합 최고</div>
+<div class="bt" style="margin-top:6px">※ 상시 약 10종류 파르페 구비, 계절마다 메뉴 변경</div>
+<div class="tip">💡 삿포로 시메 파르페 문화란? 술이나 저녁 식사 후 달콤한 파르페로 하루를 마무리하는 삿포로만의 독특한 야식 문화<br>
+💡 웨이팅 있어도 회전율이 빠른 편, 보통 20~30분 내외<br>
+💡 1층 사토도에서 기념품용 피스타치오 과자도 구매 가능</div></div>
+
+<div class="card"><div class="cname">디저트 2 · 크레미아(CREMIA) 삿포로 다누키코지점</div>
+<div class="cmeta">주소: 삿포로시 추오구 미나미2조 니시5초메<br>
+위치: 타누키코지 상점가 내 / 메가 돈키호테에서 도보 1~2분<br>
+예약: 불가 (테이크아웃 전용, 앉을 공간 없음)<br>
+영업: 13:00–21:00 (21시 이후 영업 안 하니 주의)</div>
+<div class="bt">홋카이도산 고급 생크림을 듬뿍 사용한 프리미엄 소프트아이스크림<br>
+쿠크다스 같은 고급진 랑그드샤 콘이 시그니처<br>
+진하고 크리미한 우유 맛이 특징, 콘까지 함께 먹는 것을 추천<br>
+신치토세 공항점도 있어 공항에서도 구매 가능</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">우유 소프트 바닐라(500엔) : 홋카이도 생크림의 진한 맛</div>
+<div class="mi">초코 소프트(500엔) : 초코 맛이 가장 진하다는 평</div>
+<div class="mi">믹스 바닐라+초코(500엔) : 두 맛 동시에</div>
+<div class="warn">⚠️ 현금 결제만 가능 (카드 불가)</div>
+<div class="tip">💡 테이크아웃 전용, 서서 바로 먹는 형태<br>
+💡 21시 영업 종료라 쇼핑 전에 먼저 들르는 게 안전<br>
+💡 공항에서 못 먹었다면 여기서 반드시</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">21:30 – 22:30</span><span class="sec-ttl">관광 & 편의점</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="sub-sec"><div class="sub-ttl">1. 가는 법 (도보 추천)</div>
+<div class="bt">두 디저트 가게 모두 다누키코지 1~2번가 근처에 있어 숙소까지는 직선거리로 아주 가깝다<br>
+· '파르페, 커피, 술, 사토' 본점 출발: 숙소까지 도보 약 6~8분, 가게에서 나와 북쪽(오도리 공원 방향)으로 쭉 직진하면 된다<br>
+· '크레미아' 삿포로 다누키코지점 출발: 숙소까지 도보 약 8~10분, 상점가를 빠져나와 삿포로 TV타워가 보이는 방향으로 걸어가면 된다</div></div>
+<div class="sub-sec"><div class="sub-ttl">2. 가는 길에 볼 것 (밤의 낭만)</div>
+<div class="bt">숙소로 향하는 길은 삿포로의 밤 풍경을 가장 잘 볼 수 있는 코스<br>
+호텔이 삿포로 TV타워 바로 앞에 위치해 있어 오도리 공원 야경을 걸으면서 자연스럽게 TV타워가 눈앞에 펼쳐진다<br>
+따로 일정 잡을 필요 없이 걷는 것 자체가 야경 산책이 되는 동선<br>
+5월 말이라 신록도 예쁘고 밤 10시~11시쯤 걸으면 조명도 켜져 있어 분위기 좋다</div></div>
+<div class="card"><div class="cname">■ 삿포로 TV 타워 (Sapporo TV Tower)</div>
+<div class="bt">숙소가 오도리 공원 바로 옆이라, 걷다 보면 정면에 화려하게 빛나는 TV 타워가 보인다<br>
+밤 10시~11시까지 점등되니 멋진 야경 사진을 남기기 좋다</div></div>
+<div class="card"><div class="cname">■ 오도리 공원 (Odori Park)</div>
+<div class="bt">숙소 바로 앞이 공원<br>
+밤에는 조명이 켜진 분수대나 벤치에서 현지인들이 여유를 즐기는 모습을 볼 수 있다<br>
+조용히 산책하며 하루를 마무리하기 딱</div></div>
+<div class="card"><div class="cname">■ 지하상가 '오로라 타운'</div>
+<div class="bt">만약 날씨가 춥거나 비가 온다면 지하 통로로 이동하기<br>
+지상만큼 화려하진 않지만 쾌적하게 이동할 수 있다</div></div>
+<div class="sub-sec"><div class="sub-ttl">3. 가는 길 편의점 (추천 스폿)</div>
+<div class="bt">숙소 가는 길목에 세이코마트, 로손, 세븐일레븐, 패밀리마트 등 편의점들이 여러 군데 분포</div>
+<div class="tip">💡 꼭 이날 아니어도 여행 기간 동안 곳곳에서 편의점 발견하면 들어가서 이용해 보기</div></div>
+
+<div class="card"><div class="cname">■ 세이코마트 (Secoma)</div>
+<div class="bt">홋카이도에서만 볼 수 있는 로컬 편의점, 현지인 애칭 '세코마'<br>
+'도요토미초' 우유를 사용한 유제품이 핵심</div>
+<div class="cat-lbl">신선/유제품 코너 (냉장)</div>
+<div class="mi">홋카이도 토요토미 생우유 95% 요거트(약 140~160엔) : 홋카이도산 우유를 95% 사용해서 만든 떠먹는 요거트</div>
+<div class="mi">우유 함량 95% 마시는 요구르트(약 180~210엔) : 홋카이도산 우유를 95% 사용해서 만든 마시는 요구르트</div>
+<div class="mi">Secoma 홋카이도 우유(약 200엔) : 도요토미초 원유 100% 사용, 우유 본연의 깊은 맛이 특징</div>
+<div class="mi">요츠바 특선 우유 / 4.0 우유(약 280~320엔) : 도카치산 우유, 단맛과 진한 맛이 동시에 느껴지는 인기 브랜드</div>
+<div class="mi">쟈지 우유(약 190~220엔) : 일반 우유보다 훨씬 묵직하고 고소함</div>
+<div class="mi">쟈지 요거트(약 170~190엔) : 신맛이 거의 없고 크리미하고 고소한 요거트</div>
+<div class="cat-lbl">아이스크림 코너 (냉동)</div>
+<div class="mi">홋카이도 우유 소프트(약 135~150엔) : 도요토미초 진한 우유 사용, 부드럽고 크리미한 맛</div>
+<div class="mi">유바리 멜론 소프트(약 199~228엔) : 매출 1위, 붉은 멜론 과즙 8%가 들어간 상큼 달콤한 맛</div>
+<div class="mi">홋카이도 치즈 아이스크림(약 180~200엔) : 홋카이도산 크림치즈를 사용한 아이스크림</div>
+<div class="mi">버터 아이스크림(약 170~190엔) : 고소한 버터 아이스크림 바 안에 달콤한 팥이 들어있음</div>
+<div class="cat-lbl">과자/사탕/컵라면 코너</div>
+<div class="mi">요시미 옥수수 구운 과자(약 180~220엔) : 삿포로 특산 옥수수로 만든 고소하고 짭짤한 바삭한 과자</div>
+<div class="mi">요시미 감자 과자(약 180~220엔) : 삿포로 특산 감자로 만든 고소하고 짭짤한 바삭한 과자</div>
+<div class="mi">세코마 밀크캔디(약 115엔) : 홋카이도 우유로 만든 고소하고 달달한 사탕</div>
+<div class="mi">세코마 도산 콤보 다시 우동(128엔) : 홋카이도산 다시마를 사용한 깔끔한 국물 맛</div>
+<div class="cat-lbl">핫 셰프 코너 (즉석조리)</div>
+<div class="mi">가츠동(약 600엔) / 즉석 오니기리(약 200엔) / 가라아케(약 300엔) : 매장에서 직접 요리하여 따뜻하고 퀄리티가 매우 높음, 부타동·감자 크로켓 등도 인기</div></div>
+
+<div class="card"><div class="cname">■ 로손 (LAWSON)</div>
+<div class="bt">디저트와 푸딩의 강자로, '모찌' 식감 제품이 필수</div>
+<div class="cat-lbl">냉장 디저트 코너</div>
+<div class="mi">모찌롤(약 318엔) : 떡처럼 쫀득한 빵과 달콤한 우유 크림의 조합</div>
+<div class="mi">모찌뿌요(약 113~199엔) : 쫄깃한 식감의 빵 속에 우유 크림이 든 디저트</div>
+<div class="mi">모찌타이(약 140~150엔) : 떡 같은 식감에 커스터드 크림이 든 붕어빵 모양 디저트</div>
+<div class="mi">오하요 쟈지 푸딩(약 168~190엔) : 저지우유로 만든 진하고 부드러운 우유맛 푸딩</div>
+<div class="mi">나메라카 푸딩(약 133~155엔) : 바닐라향 가득하고 크리미한 커스터드 푸딩</div>
+<div class="cat-lbl">과자 코너</div>
+<div class="mi">자갸비(약 160~190엔) : 홋카이도 감자로 만든 바삭한 식감의 스틱 과자</div>
+<div class="mi">이카후라이 과자(약 108엔) : 오징어 맛이 나는 바삭하고 짭짤한 튀김 과자</div>
+<div class="cat-lbl">아이스크림 코너 (냉동)</div>
+<div class="mi">오하요 크림브륄레 아이스크림(약 368엔) : 바닐라 아이스크림 위 설탕 코팅을 깨트려 먹는 겉바속촉 아이스크림</div>
+<div class="cat-lbl">마치카페(MACHI café) 메뉴 (카운터)</div>
+<div class="mi">아이스 우지 말차(288엔) : 전통 차 브랜드 '모리한'의 차 장인이 선정한 우지 말차와 마치카페의 정성들인 우유로, 말차의 감칠맛+단맛을 줄인 아이스 말차 라떼 (5월 19일부터 출시)</div>
+<div class="mi">말차 디저트 : 말차 밀크롤 케이크, 진한 말차 쿠키 슈, 부드러운 모찌 팬케이크 등 5월 19일부터 순차적으로 출시</div></div>
+
+<div class="card"><div class="cname">■ 세븐일레븐 (7-ELEVEN)</div>
+<div class="bt">PB 상품과 조리 식품의 퀄리티가 뛰어나다</div>
+<div class="cat-lbl">냉장 신선식품/디저트 코너</div>
+<div class="mi">계란 타마고 샌드위치(약 268엔) : 부드럽고 폭신한 계란 속이 꽉 찬 인기 샌드위치</div>
+<div class="mi">더블 크림퍼프(약 185엔) : 얇고 부드러운 슈 안에 진한 커스터드 크림+부드러운 휘핑크림이 가득한 '행복 가득 더블 휘핑 크림 퍼프'</div>
+<div class="mi">나메라카 푸딩(약 133~155엔) : 진하고 크리미한 우유와 바닐라향이 조화로운 푸딩</div>
+<div class="cat-lbl">과자/컵라면 코너</div>
+<div class="mi">이카후라이 과자(약 108엔) : 짭짤한 오징어 튀김 맛 과자</div>
+<div class="mi">몽고탄멘 나카모토 컵라면 닛신 몽고 탄멘(약 295엔) : 유명 매운 라멘 맛집 '몽고 탄멘 나카모토' 맛을 닛신과 콜라보, 매콤한 마라 미소 맛이 일품, 된장 베이스 국물에 두부와 양배추 고명이 가득</div>
+<div class="cat-lbl">냉동 식품 코너</div>
+<div class="mi">카리이모 고구마 맛탕(약 200엔) : 탕후루 같은 바삭한 식감, 살짝 해동 후 차갑게 먹기</div>
+<div class="mi">오하요 크림브륄레 아이스크림(약 368엔) : 바닐라 아이스크림 위 설탕 코팅을 깨트려 먹는 겉바속촉 아이스크림</div>
+<div class="cat-lbl">카운터 즉석 조리 코너</div>
+<div class="mi">편의점 오뎅 : 무(130엔), 계란(150엔), 실곤약(120엔) 등이 인기, 계산대 직원에게 요청하여 주문</div></div>
+
+<div class="card"><div class="cname">■ 패밀리마트 (FamilyMart)</div>
+<div class="bt">푸딩과 계란 샌드위치가 훌륭</div>
+<div class="cat-lbl">냉장 신선식품/디저트 코너</div>
+<div class="mi">계란 타마고 샌드위치(약 268엔) : 고소하고 부드러운 계란 소가 듬뿍 든 샌드위치</div>
+<div class="mi">수플레 푸딩(약 320엔) : 부드럽고 쌉싸름한 카라멜 푸딩 위에 폭신폭신하고 부드러운 치즈 수플레 케이크가 통째로 올라가 있다</div>
+<div class="mi">오하요 쟈지 푸딩(약 180~190엔) : 저지우유를 사용해 매우 진하고 고소한 맛</div>
+<div class="mi">커스터드 푸딩(약 160~180엔) : 정석적인 달콤하고 부드러운 맛의 푸딩</div>
+<div class="cat-lbl">과자 코너</div>
+<div class="mi">이카후라이 과자(약 108엔) : 중독성 있는 짭짤한 오징어 과자</div>
+<div class="cat-lbl">아이스크림 코너 (냉동)</div>
+<div class="mi">오하요 크림브륄레 아이스크림(약 368엔) : 바닐라 아이스크림 위 설탕 코팅을 깨트려 먹는 겉바속촉 아이스크림</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">22:30 – 23:00</span><span class="sec-ttl">호텔 도착</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">호텔(더 로열 파크 캔버스 삿포로 오도리 공원) 도착<br>
+루프탑 테라스 올라가서 가족사진</div>
+<div class="card"><div class="cname">루프탑 테라스 ⭐ 추천</div>
+<div class="cmeta">위치: R층 (최상층)<br>
+운영: 07:00~23:00 (연중) / 루프탑 바는 4월~10월만 운영</div>
+<div class="bt">삿포로 TV타워 정면 뷰<br>
+오도리 공원 탁 트인 전경<br>
+소파, 텐트, 화덕 설치<br>
+음료·맥주 구매(유료) 없이 야경 감상·사진 촬영만도 가능(무료)</div>
+<div class="tip">💡 저녁 귀가 후 올라가면 TV타워 야경 분위기 최고<br>
+💡 가족사진 포토존으로 딱</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">23:00 – 00:00</span><span class="sec-ttl">일과 마무리 & 취침</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">샤워 및 휴식<br>
+취침</div>
+</div>
+
+</div>
+<div class="dp" id="dp1">
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">08:00 – 09:20</span><span class="sec-ttl">기상 & 준비</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">기상<br>
+준비 (세안, 샤워, 화장, 옷 갈아입기 등)</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">09:20 – 09:30</span><span class="sec-ttl">호텔 → 식당 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">아침 식사하러 이동<br>
+호텔(더 로열 파크 캔버스 삿포로 오도리 공원) → 식당(세이코마트 편의점) 이동</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">09:30 – 10:10</span><span class="sec-ttl">아침 식사 🍱</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">조식 + 디저트<br>
+세이코마트 편의점에서 아래 중에 각자 기호에 맞게 선택해서 간단하게 아침 식사</div>
+<div class="warn">⚠️ 11:40에 오타루에서 점심 식사(카이센동) 예약되어 있으니 과식 금지!</div>
+
+<div class="card">
+<div class="cname">추천 메뉴</div>
+<div class="bt">에피타이저: 우유(홋카이도 우유, 쟈지 우유, 요츠바 4.0 우유)나 요거트(쟈지 요거트, 우유 함량 95% 마시는 요구르트)로 입가심<br>
+메인: 즉석 오니기리(명란 마요, 연어, 치즈 가쓰오, 오카카 베이컨), 가라아케(치킨 튀김), 가츠동(돈까스 덮밥), 부타동(돼지고기 덮밥), 감자 크로켓, 감자 튀김 중에 선택<br>
+디저트: 아이스크림(홋카이도 우유 소프트, 유바리 멜론 소프트, 버터 아이스크림)으로 마무리</div>
+<div class="tip">💡 만약 핫 셰프 온열 진열대에 가츠동이 안 보인다면 주방 안쪽 보기. 그럴 땐 조금만(5~10분) 기다리면 새 제품이 나온다. 다만 가츠동/부타동은 점심 전후부터 본격적으로 채워지는 경우도 있다. 기대하고 가면 없을 수 있음. 있으면 럭키!</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 세이코마트 (Secoma)</div>
+<div class="bt">홋카이도 로컬 편의점으로, '도요토미초' 우유를 사용한 유제품이 핵심<br>
+홋카이도에서만 볼 수 있는 로컬 편의점 (현지인 애칭 '세코마')<br>
+핫셰프 코너: 즉석에서 직접 조리한 오니기리, 치킨, 가츠동 등 판매<br>
+홋카이도 한정 유제품, 아이스크림, 과자류 등 독점 상품 풍부<br>
+쇼핑백 무료 제공 (타 편의점과 차별점)</div>
+<div class="cat-lbl">신선/유제품 코너 (냉장)</div>
+<div class="mi">홋카이도 토요토미 생우유 95% 요거트(약 140~160엔) : 홋카이도산 우유를 95% 사용해서 만든 떠먹는 요거트</div>
+<div class="mi">우유 함량 95% 마시는 요구르트(약 180~210엔) : 홋카이도산 우유를 95% 사용해서 만든 마시는 요구르트</div>
+<div class="mi">Secoma 홋카이도 우유(약 200엔) : 도요토미초 원유 100% 사용, 우유 본연의 깊은 맛이 특징</div>
+<div class="mi">요츠바 특선 우유 / 4.0 우유(약 280~320엔) : 도카치산 우유, 단맛과 진한 맛이 동시에 느껴지는 인기 브랜드</div>
+<div class="mi">쟈지 우유(약 190~220엔) : 일반 우유보다 훨씬 묵직하고 고소함</div>
+<div class="mi">쟈지 요거트(약 170~190엔) : 신맛이 거의 없고 크리미하고 고소한 요거트</div>
+<div class="cat-lbl">아이스크림 코너 (냉동)</div>
+<div class="mi">홋카이도 우유 소프트(약 135~150엔) : 도요토미초 진한 우유 사용, 부드럽고 크리미한 맛</div>
+<div class="mi">유바리 멜론 소프트(약 199~228엔) : 매출 1위, 붉은 멜론 과즙 8%가 들어간 상큼 달콤한 맛</div>
+<div class="mi">홋카이도 치즈 아이스크림(약 180~200엔) : 홋카이도산 크림치즈를 사용한 아이스크림</div>
+<div class="mi">버터 아이스크림(약 170~190엔) : 고소한 버터 아이스크림 바 안에 달콤한 팥이 들어있음</div>
+<div class="cat-lbl">과자/사탕/컵라면 코너</div>
+<div class="mi">요시미 옥수수 구운 과자(약 180~220엔) : 삿포로 특산 옥수수로 만든 고소하고 짭짤한 바삭한 과자</div>
+<div class="mi">요시미 감자 과자(약 180~220엔) : 삿포로 특산 감자로 만든 고소하고 짭짤한 바삭한 과자</div>
+<div class="mi">세코마 밀크캔디(약 115엔) : 홋카이도 우유로 만든 고소하고 달달한 사탕</div>
+<div class="mi">세코마 도산 콤보 다시 우동(128엔) : 홋카이도산 다시마를 사용한 깔끔한 국물 맛</div>
+<div class="cat-lbl">핫 셰프 코너 (즉석조리)</div>
+<div class="mi">가츠동(약 600엔) / 즉석 오니기리(약 200엔) / 가라아케(약 300엔) : 매장에서 직접 요리하여 따뜻하고 퀄리티가 매우 높음, 부타동·감자 크로켓 등도 인기</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 세이코마트 오도리 빗세점 ⭐ 추천</div>
+<div class="cmeta">주소: 삿포로시 추오구 오도리니시 3초메 7 오도리 빗세 지하 2층<br>
+위치: 호텔에서 도보 2분<br>
+전화: +81 11-206-9738<br>
+영업: 07:00–22:00 / 핫셰프: 있음</div>
+<div class="tip">💡 호텔에서 가장 가까운 지점, 아침 식사로 딱<br>
+💡 점포 안팎에 식사할 수 있는 테이블 있음<br>
+💡 유바리 멜론 아이스크림, 홋카이도 우유 등 세코마 한정 상품 구비</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 세이코마트 시계탑앞점</div>
+<div class="cmeta">주소: 삿포로시 추오구 기타1조 니시3초메 3 시계탑 건너편<br>
+위치: 호텔에서 도보 3분 / 삿포로역 방향 가는 길 중간<br>
+전화: +81 11-206-1641<br>
+영업: 06:00–24:00 / 핫셰프: 있음</div>
+<div class="tip">💡 삿포로역 가는 길 정중앙에 위치, 이동 중 들르기 딱<br>
+💡 삿포로 시계탑 바로 앞이라 위치 찾기 쉬움</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 세이코마트 오도리 니시5초메점</div>
+<div class="cmeta">주소: 삿포로시 추오구 오도리니시 5초메 8 쇼와빌딩 1층<br>
+위치: 호텔에서 도보 5분<br>
+전화: +81 11-590-6558<br>
+영업: 월~토 07:00–23:00 / 일·공휴일 08:00–20:00 / 핫셰프: 있음</div>
+<div class="tip">💡 오도리 공원 지하 통로로 연결돼 비 와도 이동 가능</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">10:10 – 10:30</span><span class="sec-ttl">식당 → 삿포로역 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">식당(세이코마트 오도리 빗세점) → 삿포로역 이동</div>
+<div class="card">
+<div class="cname">■ 지하철</div>
+<div class="bt">세이코마트 오도리 빗세점 (지하 2층)<br>
+→ 지하로 바로 연결된 오도리역 (도보 2~3분)<br>
+→ 지하철 탑승 → 삿포로역 하차 (1정거장, 약 3분)<br>
+소요시간 약 5~8분 / 요금 210엔</div>
+</div>
+<div class="card">
+<div class="cname">■ 도보</div>
+<div class="bt">세이코마트 오도리 빗세점에서 삿포로역 방향으로 걸어서 약 15~20분<br>
+지하보행공간(치카호) 이용 가능, 날씨 상관없이 쾌적</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">10:30 – 11:30</span><span class="sec-ttl">삿포로역 → 미나미오타루역 이동 🚇</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">JR 기차로 이동</div>
+<div class="card">
+<div class="sub-ttl">탑승 방법</div>
+<div class="bt">삿포로역 JR 개찰구 → JR 하코다테 본선 또는 쾌속 에어포트 탑승 → 미나미오타루역 하차</div>
+<div class="sub-ttl" style="margin-top:10px">소요시간 & 요금</div>
+<div class="bt">쾌속 에어포트 기준 약 32분 (일반 열차는 약 44분으로 조금 더 걸린다)<br>
+요금 640엔<br>
+IC카드(스이카·이코카) 있으면 그냥 태그하고 타면 되고, 없으면 삿포로역 JR 자동발매기에서 640엔짜리 티켓 끊으면 된다</div>
+</div>
+<div class="warn">⚠️ 쾌속 에어포트는 미나미오타루역에 서는 편과 안 서는 편이 있다<br>
+탑승 전에 행선지 표지판에서 미나미오타루(南小樽) 정차 여부 꼭 확인하기<br>
+정차 안 하는 편이면 오타루역에서 내려서 도보로 이동하면 되는데 약 15분 걸린다</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">11:30 – 11:40</span><span class="sec-ttl">미나미오타루역 → 식당 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">미나미오타루역 → 사카이마치 거리 → 식당(카이센비토 오타루 운하점)<br>
+JR 미나미오타루역 도착 후 사카이마치 거리 방향으로 이동<br>
+도보 약 7~10분 (평지, 걷기 편한 길)</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">11:40 – 12:30</span><span class="sec-ttl">오타루에서 점심 식사 (카이센동) 🐟</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">오타루(카이센비토 오타루 운하점)에서 점심 식사 (카이센동)</div>
+<div class="card">
+<div class="cname">카이센비토 오타루 운하점 (海仙人 小樽運河店) <span class="bdg bdg-g">예약 완료</span></div>
+<div class="cmeta">주소: 1-1 Sumiyoshicho, Otaru, Hokkaido 047-0015 일본<br>
+위치: JR 미나미오타루역에서 도보 약 7~10분 (오타루 오르골당 본관 바로 옆 건물 / 메르헨 교차로)<br>
+전화: +81 134-40-9001<br>
+영업: 11:00–17:00 (라스트오더 16:30)<br>
+정기휴무: 월·목 (화·수·금·토·일 영업)</div>
+<div class="bt">2026년 4월 새로 오픈한 비교적 신상 해산물 전문점<br>
+관광객·가족 단위 방문을 고려한 깔끔하고 현대적인 인테리어 스타일<br>
+전형적인 시장 통 식당과 달리 가족 단위 여행객이 편하게 앉을 수 있는 하이브리드형 관광 맛집</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">카이센닌동(2,500~3,500엔대) : 성게, 연어알, 게살에 제철 생선회(참치, 새우, 가리비, 오징어 등) 4~6종류 더 추가, 여러 가지 해산물을 조금씩 다 맛보고 싶은 이들에게 적합, 이 식당의 대표 시그니처 해산물 덮밥 ⭐</div>
+<div class="mi">우니·이쿠라·카니동(2,980엔) : 홋카이도 인기 3대 재료인 성게·연어알·게살만 밥 위에 듬뿍 올린 인기 메뉴 ⭐</div>
+<div class="mi">오타루 아사이치동 특상(4,780엔) : 고급 해산물을 푸짐하게 올린 프리미엄 해산물 덮밥</div>
+<div class="mi">카이센닌 고젠(6,800엔) : 다양한 해산물 요리를 한 번에 즐길 수 있는 고급 정식 메뉴</div>
+<div class="mi">카이센닌노 카니지루(480엔) : 게 향이 진하게 나는 따뜻한 게국, 덮밥과 함께 곁들이기 좋음</div>
+<div class="tip">💡 식사 후 바로 옆 오르골당부터 시작해 운하 방향(내리막길)으로 내려가는 것이 체력적으로 이득<br>
+💡 상호명은 '운하점'이지만 위치는 오르골당(미나미오타루역 쪽)에 더 가까움 — 길 찾을 때 '스미요시초 1-1' 주소를 확인</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">12:30 – 12:35</span><span class="sec-ttl">식당 → 오르골당 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">식당(카이센비토 오타루 운하점) → 오르골당 이동<br>
+사카이마치 거리 따라 남쪽으로 쭉 걸어가기<br>
+도보 약 3~5분<br>
+길 끝 메르헨 교차로에 오르골당 본관 바로 보임<br>
+걸어가면서 양옆 가게 구경하며 이동</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">12:35 – 13:15</span><span class="sec-ttl">오르골당 구경</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">오르골 구경 & 쇼핑<br>
+건물 앞 증기시계에서 사진 찍기</div>
+<div class="card">
+<div class="cname">오타루 오르골당 본관 (小樽オルゴール堂 本館)</div>
+<div class="cmeta">주소: 홋카이도 오타루시 사카이마치 4-1 (메르헨 교차로, 사카이마치 거리 끝)<br>
+위치: 미나미오타루역에서 도보 7분<br>
+영업: 09:00~18:00 (성수기 19:00까지)<br>
+입장료: 무료</div>
+<div class="bt">일본 최대 규모 오르골 전문점<br>
+본관에만 약 5,000종류, 상품 수로는 약 80,000점 이상의 오르골을 취급<br>
+1912년에 지어진 유럽식 벽돌 건물, 총 3층 규모<br>
+1층 오르골 / 2층 공예품+오르골 / 3층 소품샵</div>
+<div class="sub-ttl" style="margin-top:10px">포토스팟</div>
+<div class="bt">건물 앞 증기시계 (높이 5.5m, 세계 최대 증기시계)<br>
+15분마다 증기 뿜으며 5음계 멜로디 연주<br>
+증기 나올 타이밍 기다렸다가 사진 찍기<br>
+2층 창밖에서 메르헨 교차로 내려다보기</div>
+<div class="sub-ttl" style="margin-top:10px">추천 구경 & 쇼핑</div>
+<div class="mi">유리 천사 오르골(3,000엔~) : 오타루 유리 제작, 선물용 인기 1위</div>
+<div class="mi">증기시계 오르골(4,180엔) : 본관 오리지널 제품</div>
+<div class="mi">초밥 오르골(3,000엔) : 초밥이 빙글빙글 도는 재밌는 오르골</div>
+<div class="mi">후지산 오르골(1,980엔) : 가성비 좋은 기념품</div>
+<div class="sub-ttl" style="margin-top:10px">체험</div>
+<div class="bt">나만의 오르골 만들기 체험 (유공보 공방, 본관 근처)<br>
+오르골 부품 조립 + 멜로디 150곡 중 선택, 약 30~60분 소요</div>
+<div class="tip">💡 사전 예약 추천<br>
+💡 내부가 생각보다 넓고 계단이 가파르니 편한 신발 추천<br>
+💡 직접 작동시켜볼 수 있는 오르골 많으니 소리 들어보고 구매<br>
+💡 시즌마다 오르골 종류 바뀌니 새로운 제품 발견하는 재미 있음<br>
+💡 오전 시간대가 비교적 한산한 편</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">13:15 – 13:20</span><span class="sec-ttl">오르골당 → 르타오 본점 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">오르골당 본관 → 르타오 본점 이동<br>
+길 건너편 (도보 1분)</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">13:20 – 14:20</span><span class="sec-ttl">르타오 · 키타카로 · 롯카테이 디저트 🍰</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">디저트 가게<br>
+세 곳 모두 사카이마치 거리 내 도보 1~2분 거리에 나란히 위치</div>
+<div class="sub-sec"><div class="sub-ttl" style="border-bottom:none;margin-bottom:2px">[ 동선 요약 ]</div></div>
+<div class="sub-sec"><div class="sub-ttl">1. 르타오 (약 30~35분)</div>
+<div class="bt">1층에서 기념품 구입, 2층 카페에서 치즈케이크 + 커피 & 홍차 섭취하며 휴식, 전망대 구경</div></div>
+<div class="sub-sec"><div class="sub-ttl">2. 키타카로 (약 10~15분)</div>
+<div class="bt">구경 & 기념품 쇼핑</div></div>
+<div class="sub-sec"><div class="sub-ttl">3. 롯카테이 (약 10~15분)</div>
+<div class="bt">구경 & 기념품 쇼핑</div></div>
+
+<div class="card">
+<div class="cname">1. 르타오 본점 (LeTAO / ルタオ 本店)</div>
+<div class="cmeta">주소: 홋카이도 오타루시 사카이마치 7-16 (메르헨 교차로 바로 앞, 오르골당 건너편)<br>
+영업: 09:00~18:00 / 연중무휴<br>
+위치: 오르골당에서 도보 1분 (길 건너편)</div>
+<div class="bt">1998년 오타루 메르헨 교차로에 오픈한 르타오의 플래그십 본점<br>
+3층 탑 모양의 건물이 랜드마크, 한국어 가능 직원 있음</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">더블 프로마쥬 Double Fromage : 르타오 시그니처, 홋카이도 크림치즈+이탈리아 마스카르포네 2겹 치즈케이크, 부드럽게 녹는 식감이 특징 ⭐</div>
+<div class="mi">프로마쥬 데니시(297엔) : 홋카이도산 크림치즈+마스카르포네 치즈크림을 데니시로 감싸 구운 빵</div>
+<div class="mi">본점 한정 생 치즈케이크 : 조기 품절 주의, 오후 일찍 방문 추천</div>
+<div class="bt" style="margin-top:8px">2층 카페에서 케이크 + 홍차 세트로 여유롭게 즐기기 가능<br>
+기념품용 더블 프로마쥬 구매는 1층에서</div>
+<div class="sub-ttl" style="margin-top:10px">포토스팟</div>
+<div class="bt">2층 카페에서 디저트 맛본 후 영수증 챙겨서 3층 전망대 올라가기<br>
+메르헨 교차로 탁 트인 풍경 한눈에 — 인생샷 포인트</div>
+<div class="tip">💡 시식 코너 활용하면서 기념품 고르기 추천<br>
+💡 5,500엔 이상 구매 시 여권 제시하면 면세 가능<br>
+⚠️ 르타오 카페는 웨이팅이 있을 수 있다. 대기가 너무 길면 케이크만 테이크아웃해서 롯카테이 앞 벤치 등에서 가볍게 먹는 것도 방법</div>
+</div>
+
+<div class="card">
+<div class="cname">2. 키타카로 오타루 본점 (北菓楼 / Kitakaro)</div>
+<div class="cmeta">주소: 홋카이도 오타루시 사카이마치 7-22 (르타오 본점에서 도보 30초, 바로 옆)<br>
+영업: 10:00~18:00</div>
+<div class="bt">슈크림과 바움쿠헨으로 유명한 홋카이도 대표 과자 브랜드<br>
+홋카이도 진한 우유 사용, 오렌지 빛깔 간판이 눈에 띔</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">홋카이도 개척 오카키 : 홋카이도 해산물 풍미 나는 쌀과자 (새우맛, 가리비맛, 연어맛) ⭐</div>
+<div class="mi">키타노유메 슈크림(324엔) : 주먹만한 크기에 크림 가득, 겉 바삭 속 촉촉, 가성비와 맛 동시에 ⭐</div>
+<div class="mi">바움쿠헨 : 겹겹이 쌓인 촉촉한 바움쿠헨, 기념품으로 인기 ⭐</div>
+<div class="tip">💡 시식 코너 있으니 맛보고 구매 추천<br>
+💡 슈크림은 그 자리에서 바로 먹는 테이크아웃, 따뜻할 때 맛있음<br>
+💡 바움쿠헨은 홋카이도 우유랑 같이 먹으면 환상의 조합</div>
+</div>
+
+<div class="card">
+<div class="cname">3. 롯카테이 오타루점 (六花亭)</div>
+<div class="cmeta">주소: 홋카이도 오타루시 사카이마치 7-22 (키타카로와 같은 건물 내)<br>
+영업: 09:00~18:00</div>
+<div class="bt">홋카이도 대표 과자 브랜드<br>
+마루세이 버터샌드, 초콜릿 치즈케이크 비스킷 등이 유명</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">마루세이 버터샌드 : 홋카이도 버터+럼주+건포도 조합의 시그니처, 선물용으로 최고 (삿포로에도 매장이 있으니 무겁게 많이 사지 않아도 됨) ⭐</div>
+<div class="mi">스노우 콘치즈(280엔) : 바삭한 비스킷에 베이크드 치즈 아이스크림</div>
+<div class="mi">2층 셀프 커피(90엔) : 앉아서 쉬기 좋은 공간, 파격적으로 저렴</div>
+<div class="tip">💡 마루세이 버터샌드는 삿포로 본점에서도 살 수 있으니 오타루에선 현장에서 바로 먹는 스노우 콘치즈 추천</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">14:20 – 14:30</span><span class="sec-ttl">롯카테이 → 유리공방 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">롯카테이 → 유리공방(키타이치 가라스 3호관) 이동<br>
+사카이마치 거리 따라 운하 방향으로 걷기<br>
+도보 약 5~7분</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">14:30 – 15:00</span><span class="sec-ttl">유리공방 구경</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">유리 작품 구경하고 사진찍고, 유리컵·잔·오르골·장식품 등 쇼핑</div>
+<div class="sub-sec"><div class="sub-ttl" style="border-bottom:none;margin-bottom:2px">[ 동선 요약 ]</div></div>
+<div class="sub-sec"><div class="sub-ttl">1. 중앙 홀</div>
+<div class="bt">정중앙에 있는 중앙 홀(램프 카페) 입구에서 램프 조명 구경 및 인증샷 촬영</div></div>
+<div class="sub-sec"><div class="sub-ttl">2. 일본관</div>
+<div class="bt">바로 옆 일본관으로 이동해 색 변화 유리잔이나 간장병 등 기념품 쇼핑</div></div>
+<div class="sub-sec"><div class="sub-ttl">3. 서양관/컨트리관</div>
+<div class="bt">구경 & 기념품 쇼핑</div></div>
+<div class="card">
+<div class="cname">키타이치 가라스 3호관 (北一硝子 三号館)</div>
+<div class="cmeta">주소: 홋카이도 오타루시 사카이마치 7-26<br>
+영업: 09:00~18:00 / 연중무휴<br>
+위치: 롯카테이·키타카로에서 도보 2~3분 거리 (운하 방향)</div>
+<div class="bt">1891년 지어진 오래된 어업용 창고를 개조한 오타루 최대 규모의 유리 공예점<br>
+오타루의 유리공방은 마을 전체에 퍼져 있을 정도로 많지만, 관광객들이 '유리공방 구경'이라고 하면 보통 가장 규모가 크고 상징적인 키타이치 가라스 3호관을 의미<br>
+건물이 여러 개라 30분 동안 다 보는 건 불가능하니, 3호관 하나만 집중 공략하는 게 정답</div>
+<div class="sub-ttl" style="margin-top:10px">구역별 특징</div>
+<div class="bt">키타이치 가라스 3호관은 아주 넓은 단층 창고 건물<br>
+계단을 오르내릴 필요 없이 1층 평면에서 모든 구역이 연결되어 있다</div>
+<div class="cat-lbl">중앙 홀 (키타이치 홀 / 北一ホール) ⭐ 필수 방문</div>
+<div class="bt">3호관의 심장이자 하이라이트<br>
+전기 없이 167개의 석유 램프로만 불을 밝히는 카페 공간<br>
+문을 열자마자 펼쳐지는 주황빛 조명과 은은한 석유 향이 압권<br>
+주문을 하지 않아도 입구에서 안쪽을 구경하고 사진을 찍는 것이 가능</div>
+<div class="cat-lbl">일본관 (和 / WA Floor) ⭐ 추천</div>
+<div class="bt">가장 실속 있는 쇼핑 구역<br>
+젓가락 받침, 사케 잔, 유리 간장병 등 일본 특유의 섬세한 소품이 많다<br>
+특히 액체 온도에 따라 무늬 색깔이 변하는 '색 변화 유리잔'이 이곳의 베스트셀러</div>
+<div class="cat-lbl">서양관 (洋 / YOU Floor)</div>
+<div class="bt">유럽풍의 화려한 스테인드글라스 조명과 와인잔, 샹들리에 등이 전시<br>
+알록달록하고 화려한 비주얼을 좋아하신다면 이곳이 포토존으로 제격</div>
+<div class="cat-lbl">컨트리관 (COUNTRY Floor)</div>
+<div class="bt">빈티지한 석유 램프와 일상생활에서 쓰기 좋은 실용적인 주방 용품, 귀여운 유리 인형 소품들이 모여 있어 가볍게 둘러보기 좋다</div>
+<div class="sub-ttl" style="margin-top:10px">추천 아이템</div>
+<div class="mi">색 변화 유리잔 : 차가운 음료를 부으면 벚꽃이나 불꽃놀이 문양이 나타나는 잔 (선물용 1위)</div>
+<div class="mi">유리 간장병 : 입구에 간장이 묻어나지 않기로 유명한 키타이치의 스테디셀러</div>
+<div class="mi">유리 귀걸이/액세서리 : 작고 가벼워서 기념품으로 사기 좋음</div>
+<div class="sub-ttl" style="margin-top:10px">포토스팟</div>
+<div class="bt">3호관 건물 사이의 복도: 오래된 창고 건물 사이의 나무 바닥 통로가 매우 운치 있음<br>
+석유 램프 카페 내부: 주황빛 램프 조명을 배경으로 찍으면 영화 속 한 장면처럼 나옴</div>
+<div class="tip">💡 30분 효율 팁: '석유 램프 홀'의 분위기를 먼저 본 후, '일본관'에서 색 변화 잔 위주로 빠르게 구경하고 쇼핑하는 것이 가장 알차다<br>
+💡 면세: 한 매장에서 5,500엔 이상 구매 시 면세 혜택 가능 (여권 지참)<br>
+⚠️ 모든 제품이 유리이므로 가방이나 옷소매가 진열대에 닿지 않도록 주의 (통로가 다소 좁은 편)</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">15:00 – 15:10</span><span class="sec-ttl">유리공방 → 카마에이 어묵 공장 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">유리공방(키타이치 가라스 3호관) → 카마에이 어묵 공장 이동<br>
+도보 5~8분</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">15:10 – 15:40</span><span class="sec-ttl">카마에이 어묵 공장 🍢</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">어묵 공장 구경 → 어묵 시식 또는 포장<br>
+유리창 너머로 어묵 만드는 거 구경하고 겉바속촉 판롤 사서 앉아서 간식 타임 가지기</div>
+<div class="sub-sec"><div class="sub-ttl" style="border-bottom:none;margin-bottom:2px">[ 동선 요약 ]</div></div>
+<div class="sub-sec"><div class="sub-ttl">1. 입장 및 견학 (약 5분)</div>
+<div class="bt">입구 오른쪽의 통유리를 통해 어묵이 만들어지는 과정을 쓱 구경</div></div>
+<div class="sub-sec"><div class="sub-ttl">2. 주문 및 구매 (약 10분)</div>
+<div class="bt">줄을 서서 가장 유명한 '판롤' 등 먹고 싶은 어묵 고르기</div></div>
+<div class="sub-sec"><div class="sub-ttl">3. 현장 시식 (약 15분)</div>
+<div class="bt">매장 안쪽에 앉아서 쉴 수 있는 테이블과 무료 식수대가 있다<br>
+갓 튀긴 따뜻한 어묵을 맛보며 잠시 휴식</div></div>
+
+<div class="card">
+<div class="cname">카마에이 어묵 공장 직영점 (かま栄 工場直営店)</div>
+<div class="cmeta">주소: 3-7 Sakai-machi, Otaru, Hokkaido 047-0027 일본<br>
+영업: 09:00~19:00<br>
+위치: 사카이마치 거리 끝부분, 오타루 운하 근처</div>
+<div class="bt">1905년 창업한 오타루의 노포 어묵집<br>
+공장 견학과 쇼핑, 시식을 한곳에서 할 수 있는 대형 매장<br>
+"갓 만든 뜨끈한 어묵을 먹으며 만드는 과정까지 보는" 오타루 여행의 필수 간식 코스</div>
+<div class="sub-ttl" style="margin-top:10px">주요 내용</div>
+<div class="cat-lbl">어묵 제조 공정 견학 (무료)</div>
+<div class="bt">매장 한쪽에 통유리로 된 견학로가 있다<br>
+기계와 장인들이 어묵을 착착 만들어내는 모습을 실시간으로 볼 수 있다<br>
+아이들이나 어르신들도 흥미롭게 보시는 포인트</div>
+<div class="cat-lbl">갓 튀긴 어묵 구매 및 시식</div>
+<div class="bt">이곳의 핵심! 공장에서 바로 나온 따끈따끈한 어묵을 판매<br>
+구매 후 매장 내 마련된 휴게 공간에서 바로 먹을 수 있다</div>
+<div class="cat-lbl">한정판 메뉴 맛보기</div>
+<div class="bt">줄을 서서 가장 유명한 '판롤' 등 먹고 싶은 어묵 고르기<br>
+매장 안쪽에 앉아서 쉴 수 있는 테이블과 무료 식수대가 있다<br>
+갓 튀긴 따뜻한 어묵을 맛보며 잠시 휴식</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">판롤 パンロール : 어묵을 얇은 식빵으로 감싸 튀긴 카마에이의 시그니처, 겉은 바삭하고 속은 탱글 ⭐</div>
+<div class="mi">히라텐 Hiraten : 기본에 충실한 달콤 짭짤한 넓적 어묵</div>
+<div class="mi">치즈 치쿠와 チーズちくわ : 어묵 반죽 속에 고소하고 쫀득한 치즈가 듬뿍 박혀 있는 메뉴</div>
+<div class="mi">가리비·새우 어묵 帆立·海老 : 홋카이도산 가리비 관자나 통통한 새우 살이 통째로 섞여 있는 고급 어묵</div>
+<div class="tip">💡 판롤은 현장에서 바로 먹는 게 훨씬 맛있다<br>
+💡 무료 식수대: 매장 내에 종이컵과 정수기가 잘 갖춰져 있어 디저트 투어 후 입가심하기 좋다<br>
+💡 기념품: 진공 포장된 선물용 세트도 팔지만 바로 먹을 수 있는 단품 메뉴 위주로 공략하는 걸 추천</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">15:40 – 15:50</span><span class="sec-ttl">카마에이 어묵 공장 → 오타루 운하 중앙교 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">카마에이 어묵 공장 → 오타루 운하 중앙교(중앙 브릿지) 이동<br>
+도보 6~8분<br>
+<br>
+카마에이 어묵 공장 정문을 나와서 정면의 큰길을 따라 북쪽(바다/운하 방향)으로 직진<br>
+5분 정도 걷다 보면 탁 트인 운하와 산책로가 보이기 시작<br>
+관광객들이 가장 사진을 많이 찍는 '운하 중앙교(중앙 브릿지)' 지점에 도착<br>
+평지이거나 완만한 내리막이라 어르신이나 아이들도 걷기에 편하다</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">15:50 – 16:20</span><span class="sec-ttl">오타루 운하 산책</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">오타루 운하 중앙교(중앙 브릿지) → 오타루 운하 → 오타루역<br>
+오타루 운하를 통해 오타루역으로 이동하면서 산책</div>
+<div class="card">
+<div class="cname">운하 중앙교 & 소방견 붕코 (15:50~16:00)</div>
+<div class="bt"><strong>중앙교 메인 뷰 (오타루 최고의 포토존) ⭐</strong><br>
+다리 위에서 가족 단체 사진 촬영<br>
+다리 정중앙에서 운하와 붉은 벽돌 창고를 배경으로 사진찍기<br>
+<strong>소방견 붕코 동상</strong><br>
+중앙교 바로 옆 '운하 플라자(관광안내소)' 입구에 있는 동상<br>
+과거 화재 현장에서 활약했던 오타루의 영웅견 붕코와 함께 기념촬영<br>
+위치: 중앙교를 등지고 오른쪽 대각선 방향에 있는 석조 건물(운하 플라자) 바로 앞에 있어 찾기 쉽다</div>
+</div>
+<div class="card">
+<div class="cname">운하 산책로 (가스등 배경) (16:00~16:10)</div>
+<div class="bt">다리 아래 계단으로 내려가 운하를 바로 곁에 두고 걷기<br>
+63개의 클래식한 가스등이 늘어선 길을 걸으며 운하 너머 창고 건물의 디테일을 구경<br>
+가스등 옆에서 창고를 배경으로 찍는 셀카가 아주 잘 나온다<br>
+운하 크루즈 배가 지나가는 모습도 볼 수 있다<br>
+오후 4시가 넘어가면 가스등에 불이 서서히 들어오기 시작할 수 있다</div>
+</div>
+<div class="card">
+<div class="cname">오타루역 방향으로 이동 (16:10~16:20)</div>
+<div class="bt">운하 중앙교에서 오타루역까지 뻗은 큰 길(중앙로)을 따라 직진<br>
+약 8~10분 정도 소요되는 완만한 오르막길<br>
+길을 건너지 않고 쭉 올라가기만 하면 오타루역 정면에 도착</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">16:20 – 17:10</span><span class="sec-ttl">오타루역 → 삿포로역 이동 🚇</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">JR 기차로 이동</div>
+<div class="card">
+<div class="sub-ttl">탑승 방법</div>
+<div class="bt">오타루역 JR 개찰구 → JR 하코다테 본선 or 쾌속 에어포트 탑승 → 삿포로역 하차</div>
+<div class="sub-ttl" style="margin-top:10px">소요시간 & 요금</div>
+<div class="bt">소요시간 약 32~44분<br>
+요금 640엔<br>
+<br>
+플랫폼 확인: 개찰구를 통과하면 전광판에 'for Sapporo(札幌)'라고 적힌 플랫폼 번호를 확인, 보통 1, 2, 4번 승강장을 주로 사용<br>
+쾌속 에어포트(Rapid Airport): 시간표에 'Rapid Airport'라고 적힌 기차가 가장 빠르다(약 32~35분). 일반 열차(Local)는 모든 역에 서기 때문에 조금 더 오래 걸린다<br>
+IC카드(스이카·이코카) 있으면 그냥 태그하고 타면 되고, 없으면 삿포로역 JR 자동발매기에서 640엔짜리 티켓 끊으면 된다</div>
+</div>
+<div class="tip">💡 오른쪽 창가 자리 사수! ⭐<br>
+오타루에서 삿포로로 돌아갈 때는 진행 방향 기준 오른쪽 좌석에 앉기<br>
+약 15분 정도 바다 바로 옆을 달리는 환상적인 풍경을 볼 수 있다</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">17:10 – 17:20</span><span class="sec-ttl">삿포로역 → 식당 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">삿포로역 → 식당 이동</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">17:20 – 18:20</span><span class="sec-ttl">저녁 식사 (스프카레) 🍛</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">저녁 식사 (스프카레)<br>
+아래 중에 1곳 선택</div>
+<div class="tip">💡 모든 스프카레 식당 예약 불가, 현장 웨이팅만 가능<br>
+💡 삿포로역 도착 후 17:00 오픈 직후 방문이 웨이팅 최소화</div>
+
+<div class="card">
+<div class="cname">■ 오쿠시바 쇼텐 역전 소세이지점 (スープカリー 奥芝商店 駅前創成寺)</div>
+<div class="cmeta">주소: 삿포로시 추오구 기타2조 히가시 1초메 삿포로역 지하 파울타운 식당가<br>
+위치: 삿포로역 지하 23번 출구에서 도보 약 1분<br>
+전화: 011-271-0840<br>
+영업: 11:00–15:00 / 17:00–20:30 (라스트오더 20:00)<br>
+⚠️ 국물 소진 시 조기 마감<br>
+예약: 불가 / 현장 웨이팅 · 17:00 오픈 직후 방문 추천<br>
+가격대: 1,000엔~1,999엔</div>
+<div class="bt">새우 육수 스프카레 원조집<br>
+60L 냄비에 단새우 머리 2,000마리 분량을 하룻밤 숙성시켜 만드는 진하고 깊은 새우 육수가 시그니처<br>
+삿포로역 남쪽 지하 파울타운에 위치, 카운터석에서 조리 과정 직접 볼 수 있는 오픈 키친<br>
+테이블석·다다미석도 있어 가족 방문에 편함<br>
+타베로그 카레 EAST 백명점 2024 선정 / 금연 / 카드 결제 가능</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="bt" style="margin-top:6px"><strong>스프 베이스</strong></div>
+<div class="mi">원조 새우 스프(おくおく) : 시그니처, 첫 방문이면 무조건 이걸로 ⭐</div>
+<div class="mi">치킨 스프(しばしば) : 담백하고 가벼운 맛</div>
+<div class="mi">굴 스프(てらてら) : 해산물 풍미 진함</div>
+<div class="mi">훈제 새우 스프(もくおく) : 창성지 한정 메뉴</div>
+<div class="bt" style="margin-top:8px"><strong>토핑</strong></div>
+<div class="mi">오쿠시바그 카레 : 육즙 가득한 대형 햄버그스테이크, 시그니처 ⭐</div>
+<div class="mi">치킨 레그 : 부드러운 닭다리, 스프카레 정석 토핑</div>
+<div class="mi">브로콜리 추가 : 튀긴 브로콜리, 필수 추가</div>
+<div class="mi">밥에 치즈 추가 : 홋카이도 유제품, 강력 추천</div>
+<div class="bt" style="margin-top:8px"><strong>매운맛</strong></div>
+<div class="bt">1~13단계 선택 가능 — 4~5단계가 한국인 입맛에 적당</div>
+<div class="tip">💡 삿포로역 지하라 비나 눈 관계없이 이동 가능<br>
+💡 17:10 삿포로역 도착 → 바로 지하로 내려가면 웨이팅 거의 없음<br>
+💡 국물 소진 시 조기 마감되니 너무 늦게 가지 말 것</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 스프카레 가라쿠 삿포로역점 (SOUP CURRY GARAKU 札幌駅北口店)</div>
+<div class="cmeta">주소: 삿포로시 기타구 기타7조 니시2초메 8-1 삿포로 스퀘어 빌딩 B1F (Moi 건물 內)<br>
+위치: 삿포로역 북쪽 출구에서 도보 약 2분<br>
+전화: 011-758-4500<br>
+영업: 11:30–15:30 / 17:00–21:00 (라스트오더 20:30)<br>
+⚠️ 국물 소진 시 조기 마감<br>
+예약: 불가 / 현장 웨이팅<br>
+가격대: 1,200엔~1,999엔</div>
+<div class="bt">스스키노 본점의 맛을 삿포로역 바로 앞에서 그대로 즐길 수 있는 최고의 대안 매장<br>
+비법 고기 육수(폰드보)와 21가지 향신료를 블렌딩하여 한국인 입맛에 가장 대중적으로 잘 맞는 진한 카레 맛<br>
+본점에 비해 회전율이 빠르고 매장 내부가 쾌적하여 가족 단위 식사에 더 적합함<br>
+금연 / 카드 결제 가능</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">야와라카 치킨 레그 야채 : 대중적인 압도적 1위 시그니처 메뉴 ⭐</div>
+<div class="mi">토로토로 구운 카쿠니 돼지 : 푹 끓여내어 입에서 사르르 녹는 돼지갈비 카레</div>
+<div class="mi">브로콜리 토핑 추가 : 필수! 튀긴 브로콜리의 아삭하고 고소한 풍미가 일품</div>
+<div class="mi">밥에 치즈 추가 : 노란 치즈가 올라가 풍미를 더함</div>
+<div class="bt" style="margin-top:8px"><strong>매운맛</strong></div>
+<div class="bt">1~5단계(기본) 선택 가능 — 보통 3단계(신라면 수준)나 5단계 추천</div>
+<div class="tip">💡 17:10쯤 삿포로역에 도착해 북구 쪽 매장으로 오픈런하면 대기 없이 바로 입장할 확률이 매우 높음<br>
+💡 본점과 달리 카드 결제가 가능하여 엔화 현금 부담이 적음</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">18:20 – 21:20</span><span class="sec-ttl">쇼핑 & 휴식</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">삿포로역 → 오도리역 → 스스키노역 방향 패션 쇼핑<br>
+백화점/캐릭터/대형몰 가장 먼저 방문 권장 (백화점/쇼핑몰은 20:00 종료)</div>
+<div class="tip">💡 텍스리펀: 보통 20:00 전후로 백화점 카운터가 마감되니 구매 후 바로 처리할 것<br>
+💡 준비물: 여권(실물), 할인 쿠폰 캡처본</div>
+
+<div class="card">
+<div class="cname">[ 삿포로역 ] 백화점/캐릭터/대형몰</div>
+<div class="sub-ttl" style="margin-top:10px">■ 다이마루 백화점 (大丸札幌店)</div>
+<div class="cmeta">영업: 10:00~20:00</div>
+<div class="bt">주요품목: 명품, 손수건, 럭셔리 뷰티, 식품관</div>
+<div class="tip">💡 1층 안내데스크에서 여권 보여주고 '5% 게스트 카드' 꼭 먼저 발급받기</div>
+<div class="sub-ttl" style="margin-top:12px">■ 삿포로 스텔라플레이스 (Stellar Place)</div>
+<div class="cmeta">영업: 10:00~21:00 (일부 층/매장 상이)</div>
+<div class="bt">주요품목: 프릭스스토어(Center 2F), 아트모스, 캐릭터 숍</div>
+<div class="tip">💡 5층에 포켓몬센터, 디즈니 스토어, 스누피 타운 밀집</div>
+<div class="sub-ttl" style="margin-top:12px">■ 아피아(APIA) 지하상가</div>
+<div class="cmeta">영업: 10:00~21:00</div>
+<div class="bt">주요품목: GU, 유니클로, 무인양품(MUJI)</div>
+<div class="tip">💡 삿포로역 지하 광장에서 바로 연결되는 가성비 쇼핑 존</div>
+</div>
+
+<div class="card">
+<div class="cname">[ 오도리역 ] 트렌디 패션/브랜드</div>
+<div class="bt">지하도 '치카호'를 따라 도보 이동 가능</div>
+<div class="sub-ttl" style="margin-top:10px">■ 삿포로 파르코 (PARCO)</div>
+<div class="cmeta">영업: 10:00~20:00</div>
+<div class="bt">주요품목: 빔즈(BEAMS), 캐피탈(KAPITAL), 비세컨드(B'2nd)</div>
+<div class="tip">💡 트렌디한 편집숍이 가장 많은 곳, 텍스리펀은 7층 카운터 이용</div>
+<div class="sub-ttl" style="margin-top:12px">■ IKEUCHI GATE (자라)</div>
+<div class="cmeta">영업: 10:00~20:00</div>
+<div class="bt">주요품목: 자라(ZARA)</div>
+<div class="tip">💡 기존 PIVOT 매장이 문을 닫고 이곳 근처로 이전함 — 폐점된 PIVOT 건물이 아닌 IKEUCHI GATE 인근으로 가야 함</div>
+</div>
+
+<div class="card">
+<div class="cname">[ 타누키코지 & 스스키노 ] 스트릿/빈티지/드럭스토어</div>
+<div class="bt">밤늦게까지 영업하는 곳이 많아 마지막 순서로 추천</div>
+<div class="sub-ttl" style="margin-top:10px">■ 타누키코지 상점가 (아케이드)</div>
+<div class="bt">· 휴먼메이드(HUMAN MADE): 'Ponkotan(폰코탄)' 매장 내 위치<br>
+· 베이프 스토어(BAPE): 오도리에서 스스키노 넘어가는 길목<br>
+· 아트모스(atmos): 스니커즈 전문<br>
+· 브링(BRING) / 세컨드스트릿: 하이엔드 중고 및 빈티지 구제</div>
+<div class="sub-ttl" style="margin-top:12px">■ 노르베사 (NORBESA)</div>
+<div class="cmeta">영업: 매장별 상이 (보통 23:00까지)</div>
+<div class="bt">주요품목: 만다라케(피규어/중고 굿즈)</div>
+<div class="tip">💡 옥상에 대형 관람차가 있는 건물</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">21:20 – 22:50</span><span class="sec-ttl">이자카야 🍻</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">타코야끼·오코노미야키·꼬치 구이에 하이볼이나 맥주 한잔으로 하루 마무리<br>
+아래 중에 1곳 선택</div>
+
+<div class="card">
+<div class="cname">■ 타코야키 야키소바 카네즈키 미카즈키 ⭐</div>
+<div class="cmeta">주소: 삿포로시 추오구 미나미1조 니시5초메 16 (프레지던트 마츠이 빌딩 100 1F)<br>
+위치: 오도리역 1번 출구 도보 2분 / 호텔까지 도보 약 10분<br>
+영업: 11:30–23:00 (금/토 기준) · 라스트오더: 보통 22:00~22:30<br>
+금연 · 결제: 현금 · 예약: 가능 (인스타그램, 전화, 구글맵, 핫페퍼 등)</div>
+<div class="bt">현지인들이 퇴근 후 하이볼 한잔하러 들르는 찐 맛집<br>
+일반적인 타코야끼 집과 달리 테이블석이 잘 마련되어 있어 4인 가족이 앉기에 적합<br>
+아늑하고 아기자기, 편안하게 대화나누거나 휴식을 취하기 좋은 공간<br>
+겉은 부드럽고 속은 촉촉한 타코야끼가 일품이며, 철판에서 볶아내는 야키소바도 인기가 많다<br>
+동선: 쇼핑 동선상 오도리와 스스키노 사이에 위치해 있어, 쇼핑을 마치고 호텔로 돌아가는 길에 들르기 최적</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">타코야끼 : 기본 소스 외에 소금/후추 등 다양한 맛 선택 가능 (1알씩 낱개주문 가능 / 맛 종류 22~36가지)</div>
+<div class="mi">야키소바 : 면발이 쫄깃하고 소스 맛이 진해 맥주 안주로 최고</div>
+<div class="mi">철판 안주 : 간단한 해산물이나 채소 철판 구이류</div>
+<div class="mi">음료 : 유바리 메론 사와(칵테일), 메론 하이볼, 맥주</div>
+<div class="warn">⚠️ 자리세 인당 470엔 (일본 이자카야에서는 대부분 자리세 추가)</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 긴다코 하이볼 사카바 스스키노점 (築地銀だこ ハイボール酒場 すすきの店)</div>
+<div class="cmeta">주소: 삿포로시 추오구 미나미5조 니시3초메 11-2 Keiwa23 빌딩 1F·2F<br>
+위치: 스스키노 중심가, 라무스케에서 도보 2분 / 호텔에서 도보 12분<br>
+영업: 17:00–04:00 (심야 영업)<br>
+예약: 불가 · 가격대: 1,000~2,000엔 · 금연</div>
+<div class="bt">1층에서 주문 후 2층 좌석 이용<br>
+본래 서서 먹는 곳이 많으나 이곳은 앉아서 먹는 테이블석이 있음<br>
+테이크아웃 가능<br>
+다만 계단이 가파르고 매장이 좁아 4인 가족이 아주 안락하게 쉬기에는 다소 협소</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">소스 타코야키 / 치즈 명란 타코야키 / 야키소바 / 가라아게</div>
+<div class="tip">💡 새벽까지 영업하여 시간 제약 없음</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 타코와 하이볼 타누키코지 본점 (タコとハイボール 札幌狸小路本店)</div>
+<div class="cmeta">주소: 삿포로시 추오구 미나미2조 니시4초메 1-3 삿포로 나나이로 1F<br>
+위치: 타누키코지 4초메 입구, 호텔에서 도보 7분 / 라무스케에서 도보 5분<br>
+영업: 11:00–23:00 (라스트오더 22:30)<br>
+예약: 불가 · 가격대: 1,000~2,000엔 · 금연</div>
+<div class="bt">상점가 길목에 오픈된 형태의 캐주얼한 술집<br>
+4인 테이블이 있으나 의자가 높은 편이고 등받이가 없어 오래 앉아있기엔 불편할 수 있음<br>
+테이크아웃 가능</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">네기다코 파 타코야끼 / 명란 타코야끼 / 하이볼 세트</div>
+<div class="tip">💡 23:00까지라 시간은 적당하지만, 이자카야라기보다는 '타코야키 가판대 술집' 느낌이 강함<br>
+💡 매장에서 먹을 경우 1인 1메뉴+1음료 해야 함</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">22:50 – 23:00</span><span class="sec-ttl">식당 → 호텔 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">식당(이자카야) → 호텔(더 로열 파크 캔버스 삿포로 오도리 공원) 이동</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">23:00 – 00:00</span><span class="sec-ttl">일과 마무리 & 취침</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">샤워 및 휴식<br>
+취침</div>
+</div>
+
+</div>
+<div class="dp" id="dp2">
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">08:00 – 09:20</span><span class="sec-ttl">기상 & 준비</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">기상<br>
+준비 (세안, 샤워, 화장, 옷 갈아입기 등)</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">09:20 – 09:30</span><span class="sec-ttl">호텔 → 식당 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">아침 식사하러 이동<br>
+호텔(더 로열 파크 캔버스 삿포로 오도리 공원) → 식당 이동</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">09:30 – 10:20</span><span class="sec-ttl">아침 식사 🍳</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">호텔 근처에서 간단하게 아침 식사<br>
+아래 식당들 중에 먹고 싶은 것 먹기</div>
+
+<div class="card">
+<div class="cname">■ 오니기리노 아린코 (おにぎりのありんこ) 오로라 타운점</div>
+<div class="cmeta">주소: 삿포로시 추오구 오도리니시 2초메 (오로라 타운 지하상가 내)<br>
+위치: 호텔 지하 연결 통로 이용 시 도보 3분 / TV타워 방향 지하상가<br>
+전화: +81 11-219-0250<br>
+영업: 08:00–20:00 / 예약: 불가 / 포장 가능<br>
+가격대: 주먹밥 250엔~, 돈쥬 300엔~</div>
+<div class="bt">삿포로 현지인들의 소울 푸드<br>
+주문 즉시 따뜻한 밥으로 만들어주는 주먹밥과 뜨끈한 돈쥬(돼지고기 된장국)<br>
+일본 편의점 주먹밥과는 차원이 다른 크기와 맛<br>
+1980년부터 시작된 삿포로 주먹밥 노포</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">치즈 가쓰오 주먹밥(330엔) : 아린코 인기 No.1 시그니처 메뉴</div>
+<div class="mi">연어(사케) 주먹밥(330엔) : 가장 대중적인 맛</div>
+<div class="mi">연어알 주먹밥 : 홋카이도 한정 맛 프리미엄 메뉴</div>
+<div class="mi">돈쥬 돼지고기 된장국(330엔) : 필수 주문, 따뜻한 국물의 정석</div>
+<div class="mi">명란(타라코) 주먹밥(330엔) : 짭조름한 맛</div>
+<div class="tip">💡 4인 가족 팁: 현지인 대기 있음 (회전율 빠름)<br>
+매장이 협소하여 4인 가족이 앉기 힘들면 포장(테이크아웃) 후 호텔 라운지 식사 권장<br>
+호텔 2층 라운지에서 공원 뷰를 보며 편하게 먹는 것이 효율적<br>
+단, 호텔 라운지에서도 먹어도 되는지 확인 필요</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 비 드 프랑스 (Vie de France) 오로라 타운점</div>
+<div class="cmeta">주소: 삿포로시 추오구 오도리니시 2초메 (오로라 타운 지하상가 내)<br>
+위치: 호텔 지하 연결 통로 이용 시 도보 3분 / 아린코 근처<br>
+전화: +81 11-219-3353<br>
+영업: 07:30–21:00 / 예약: 불가 (셀프 서비스)<br>
+가격대: 모닝 세트 500엔~700엔</div>
+<div class="bt">일본의 대표적인 베이커리 카페<br>
+가성비 좋은 모닝 세트가 잘 되어 있어 커피와 빵으로 가볍게 시작하기 좋음<br>
+오로라 타운 지하 중심부에 위치해 접근성이 뛰어남</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">모닝 세트 빵+음료+사이드(500~700엔) : 선택한 빵(크로와상, 소금빵, 샌드위치 등) + 음료 + 사이드(삶은 계란, 바나나, 또는 요거트 중 택 1)</div>
+<div class="mi">치즈 카레 고로케(250엔) : 현지인 인기 메뉴 부동의 1위, 바삭하게 튀겨낸 빵 속에 진한 카레와 크림치즈가 듬뿍</div>
+<div class="mi">애플 파이(280엔) : 겹겹이 층을 이룬 바삭한 파이 속에 큼직하게 썰어 넣은 사과 절임</div>
+<div class="mi">메론빵(200엔) : 겉은 쿠키 생지로 바삭(사쿠사쿠)하고 속은 폭신(후와후와)한 겉바속촉 스타일. 5월 말이면 시즌 한정 메뉴가 있을 확률이 높다</div>
+<div class="mi">시오판 소금빵(180엔) : 담백하고 고소함</div>
+<div class="mi">소시지 데니쉬 롤(300엔) : 든든한 조리빵</div>
+<div class="tip">💡 4인 가족 팁: 넓은 매장에서 여유 있게 커피 한 잔 하며 대화하기 가장 좋은 장소<br>
+좌석 확보 용이</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 나카우 (なか卯) 삿포로 오도리점</div>
+<div class="cmeta">주소: 삿포로시 추오구 미나미 1조 니시 1초메 13-1<br>
+위치: 호텔 정문에서 나와 오른쪽(남쪽)으로 한 블록, 도보 2분<br>
+영업: 24시간 / 예약: 불가 (키오스크 주문)<br>
+가격대: 450엔~900엔 (세트 기준)</div>
+<div class="bt">일본의 대중적인 덮밥 & 우동 전문점<br>
+교토풍 다시(육수)를 사용하여 국물이 맑고 깊으며 짜지 않음<br>
+테이블석이 잘 갖춰져 있어 4인 가족이 마주 보고 앉아 식사하기 좋음</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">하이카라 우동 따뜻함(300엔~) : 국물 요리를 원한다면 최고 가성비</div>
+<div class="mi">오야코동 닭고기 계란 덮밥(450엔) : 나카우의 시그니처 메뉴</div>
+<div class="mi">구운 연어 정식(600엔) : 일본식 정갈한 아침 밥상</div>
+<div class="mi">소고기 우동(550엔) : 든든한 고기 국물 우동</div>
+<div class="tip">💡 4인 가족 팁: "나는 무조건 앉아서 국물 있는 밥을 먹어야겠다"면 여기가 1순위<br>
+음식 나오는 속도가 매우 빨라 20~30분 컷 식사가 가능<br>
+대기 거의 없음 / 즉시 입장 가능</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">10:20 – 10:30</span><span class="sec-ttl">식당 → 호텔 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">아침 식사 마치고 호텔로 복귀<br>
+식당 → 호텔(더 로열 파크 캔버스 삿포로 오도리 공원) 이동</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">10:30 – 11:00</span><span class="sec-ttl">호텔 체크아웃 🏨</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">방에서 짐 챙겨서 로비(2층)로 이동해서 호텔 체크아웃<br>
+호텔(더 로열 파크 캔버스 삿포로 오도리 공원) 떠나기</div>
+<div class="warn">⚠️ 체크아웃 시간이 11:00로 정해져 있으니 최소 10:50까지는 짐 전부 챙겨서 방에서 나와야 함</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">11:00 – 11:10</span><span class="sec-ttl">호텔 → 정류장 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">짐 전부 챙겨서 캐리어 끌고 버스 타러 이동<br>
+호텔(더 로열 파크 캔버스 삿포로 오도리 공원) → 버스 정류장(오도리 니시 5초메 정류장)</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">11:10 – 12:30</span><span class="sec-ttl">삿포로 → 조잔케이 온천 마을 이동 🚌</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">갓파라이너(조잔케이 온천 마을과 삿포로 시내를 연결하는 예약제 관광 셔틀버스)로 이동<br>
+삿포로(오도리 니시 5초메 정류장) → 버스 탑승 → 조잔케이 온천 마을 이동</div>
+<div class="warn">⚠️ 11:30에 출발하는 버스이므로 최소한 10~20분 전에는 탑승 완료해야 함!</div>
+<div class="card">
+<div class="cname">갓파라이너 (かっぱライナー) <span class="bdg bdg-g">예약 완료</span></div>
+<div class="bt">인원 4명 / 약 60분 소요<br>
+<br>
+탑승 정류장: 오도리 니시 5초메 정류장<br>
+(TV타워 앞 니시 1초메에서도 탑승 가능 / 호텔에서 도보 약 5~10분)<br>
+<br>
+요금: 편도 1,260엔 (인터넷 예약 기준)</div>
+<div class="warn">⚠️ 현금 지참 필수 (IC카드 단말 없는 차량 있음)<br>
+⚠️ 하차 정류장: 조잔케이 신사 앞 (定山渓神社前, Jozankei-jinja-mae)<br>
+안내 방송에서 "조잔케이 진자 마에"라고 나오면 내릴 준비 하기</div>
+<div class="tip">💡 예약 완료된 버스라 정류장에 시간 맞춰 나가면 됨<br>
+💡 출발 5~10분 전에 정류장 도착 권장</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">12:30 – 12:35</span><span class="sec-ttl">버스 정류장 → 료칸 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">캐리어 들고 버스에서 하차<br>
+버스 정류장(조잔케이 신사 앞) → 료칸(조잔케이 다이치 호텔 스이잔테이) 이동<br>
+정류장에서 료칸 입구까지의 거리 약 100m 내외 / 도보 1~3분</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">12:35 – 12:45</span><span class="sec-ttl">료칸에 짐 맡기기</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">가벼운 몸으로 동네 산책하기 위해 료칸(조잔케이 다이치 호텔 스이잔테이)에 짐만 먼저 맡기기<br>
+체크인 전 '짐 보관 서비스' 이용</div>
+<div class="warn">⚠️ 짐 보관증 꼭 받기!</div>
+<div class="card">
+<div class="cname">조잔케이 다이치 호텔 스이잔테이 (定山渓第一寶亭留 翠山亭) <span class="bdg bdg-g">예약 완료</span></div>
+<div class="cmeta">주소: 〒061-2303 Hokkaido, Sapporo, Minami Ward, Jozankeionsennishi, 3 Chome-105<br>
+전화: +81 11-598-2141<br>
+체크인: 오후 3:00 / 체크아웃: 오전 11:00</div>
+<div class="bt">짐 보관 서비스: 24시간 운영 프런트 데스크에서 짐 보관 및 귀중품 보관함 이용 가능<br>
+객실 배달 서비스: 짐을 맡겨두고 관광을 다녀오면, 체크인 시간에 맞춰 직원들이 미리 짐을 객실 안에 넣어두는 경우가 많다<br>
+라운지 이용: 혹시 너무 일찍 도착해 지쳤다면, 스이잔테이는 투숙객용 라운지가 잘 되어 있으니 잠시 쉬었다 가도 좋다</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">12:45 – 13:45</span><span class="sec-ttl">점심 식사 & 간식/디저트 🍜</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">점심 식사 & 간식/디저트<br>
+먹고 싶은 것으로 선택해서 먹기</div>
+<div class="sub-sec"><div class="sub-ttl" style="border-bottom:none;margin-bottom:2px">[ 동선 요약 ]</div></div>
+<div class="sub-sec"><div class="sub-ttl">코요테이 or 조잔케이 라멘 닌자 → 사카노우에노 모나카 → 다이코쿠야</div></div>
+
+<div class="sub-ttl" style="margin-top:12px">식사</div>
+
+<div class="card">
+<div class="cname">■ 코요테이 (紅葉亭 / Kouyoutei)</div>
+<div class="cmeta">주소: 〒061-2302 Hokkaido, Sapporo, Minami Ward, Jozankeionsenhigashi, 3 Chome-239<br>
+위치: 료칸 정문에서 도보 4분 (조잔케이 신사 인근)<br>
+전화: +81 11-598-2421<br>
+영업: 11:00~16:00 (브레이크 타임 없이 비교적 늦게까지 운영)<br>
+가격대: 900엔~1,600엔</div>
+<div class="bt">1927년 창업하여 100년 가까운 전통을 자랑하는 조잔케이 대표 정통 소바 전문점<br>
+돌로 갈아 만든 메밀가루를 사용하여 향이 깊고, 일본식 정원 뷰를 보며 운치 있게 식사 가능</div>
+<div class="sub-ttl" style="margin-top:8px">추천 메뉴</div>
+<div class="mi">덴세이로 튀김 소바 : 바삭한 튀김과 차가운 메밀면의 조합</div>
+<div class="mi">카모세이로 오리고기 소바 : 따뜻하고 진한 오리 국물에 찍어 먹는 소바</div>
+<div class="tip">💡 브레이크 타임 걱정 없이 13시 이후에도 여유롭게 식사하고 싶은 가족에게 추천</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 조잔케이 라멘 닌자 (Jozankei Ramen Ninja)</div>
+<div class="cmeta">주소: 〒061-2302 Hokkaido, Sapporo, Minami Ward, Jozankeionsenhigashi, 3 Chome-232<br>
+위치: 료칸 정문에서 도보 2분 (매우 가까움)<br>
+전화: +81 11-598-5188<br>
+영업: 11:00~15:30 (점심 위주 영업, 재료 소진 시 조기 마감)<br>
+가격대: 라멘 900엔~1,300엔 / 교자 500엔 내외</div>
+<div class="bt">조잔케이에서 인지도가 가장 높은 관광객 선호도 1위 라멘 전문점<br>
+두툼한 차슈와 진한 홋카이도식 미소 국물이 특징이며, 닌자 컨셉의 인테리어로 여행 기분을 내기 좋음</div>
+<div class="sub-ttl" style="margin-top:8px">추천 메뉴</div>
+<div class="mi">닌자 미소 라멘 : 가장 인기 있는 시그니처 메뉴</div>
+<div class="mi">차슈 라멘 : 고기를 좋아하는 일행에게 강력 추천</div>
+<div class="mi">수제 교자 : 라멘만 먹기 아쉬울 때 4명이 나눠 먹기 좋음</div>
+<div class="tip">💡 대기 줄이 있을 수 있으나 회전율이 빠름, 4인 테이블석이 있어 가족 식사에 적합</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 카메노야 (かめのや)</div>
+<div class="cmeta">주소: 〒061-2302 Hokkaido, Sapporo, Minami Ward, Jozankeionsenhigashi, 2 Chome<br>
+위치: 료칸 정문에서 도보 3~4분<br>
+영업: 11:30~15:00<br>
+가격대: 800엔~1,500엔</div>
+<div class="bt">소바, 우동, 덮밥(텐동) 등 다양한 메뉴를 갖춘 깔끔하고 정갈한 일식당<br>
+자극적이지 않은 맛으로 남녀노소 누구나 무난하게 즐길 수 있으며, 인테리어가 현대적이고 쾌적함</div>
+<div class="sub-ttl" style="margin-top:8px">추천 메뉴</div>
+<div class="mi">에비텐동 새우튀김 덮밥 : 푸짐한 튀김이 올라간 든든한 한 끼</div>
+<div class="mi">키츠네 우동/소바 : 가볍고 따뜻하게 먹기 좋음</div>
+<div class="tip">💡 일행 중 소바를 못 먹는 사람이 있다면 우동이나 덮밥이 있는 이곳이 최고의 선택지</div>
+</div>
+
+<div class="sub-ttl" style="margin-top:16px">간식/디저트</div>
+
+<div class="card">
+<div class="cname">■ 사카노우에노 모나카 (坂ノ上の最中)</div>
+<div class="cmeta">위치: 료칸 바로 옆 (스이잔테이 클럽 1층) / 도보 1분<br>
+영업: 10:00~17:00 (재료 소진 시 조기 종료)<br>
+가격대: 모나카 개당 400엔~600엔 내외</div>
+<div class="bt">일반적인 모나카의 틀을 깨고 서양식 무스 케이크를 접목한 '아트 모나카' 전문점<br>
+스이잔테이 계열에서 운영하여 맛과 비주얼 모두 최상급이며, 선물용으로도 인기가 높음</div>
+<div class="sub-ttl" style="margin-top:8px">추천 메뉴</div>
+<div class="mi">무스 모나카 플레인 치즈 무스 : 진한 치즈의 풍미가 일품인 시그니처</div>
+<div class="mi">계절 한정 모나카 : 딸기, 밤 등 시즌마다 바뀌는 화려한 비주얼의 메뉴</div>
+<div class="tip">💡 구매 후 바로 먹어야 바삭한 식감을 즐길 수 있음, 카페 내 자리가 협소하므로 포장해 가거나 산책하며 먹기 좋음</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 다이코쿠야 (大黒屋)</div>
+<div class="cmeta">위치: 료칸에서 도보 4분<br>
+영업: 08:00~재료 소진 시 종료</div>
+<div class="bt">100년 전통을 자랑하는 조잔케이 최고의 명물 만쥬 가게<br>
+흑설탕을 넣은 쫄깃한 피와 달지 않은 팥소의 조화로 남녀노소 모두에게 사랑받는 곳</div>
+<div class="warn">⚠️ 오후 늦게 가면 품절 주의</div>
+<div class="sub-ttl" style="margin-top:8px">추천 메뉴</div>
+<div class="mi">온센 만쥬 : 갓 쪄낸 따끈한 상태로 먹을 때 가장 맛있음</div>
+<div class="tip">💡 4인 가족이라면 맛보기용으로 낱개 구매 후, 입맛에 맞으면 선물용 박스를 구매하는 것을 권장</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">13:45 – 15:00</span><span class="sec-ttl">조잔케이 온천 마을 관광 & 산책</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">산책하며 동네 풍경 구경 & 족욕 & 사진 촬영</div>
+<div class="sub-sec"><div class="sub-ttl" style="border-bottom:none;margin-bottom:2px">[ 동선 요약 ]</div></div>
+<div class="sub-sec"><div class="sub-ttl">조잔 겐센 공원 → 후타미 족욕탕 → 후타미 출렁다리 → 조잔케이 신사 → 료칸 복귀</div></div>
+
+<div class="card">
+<div class="cname">■ 조잔 겐센 공원 (定山源泉公園)</div>
+<div class="cmeta">위치: 다이코쿠야(만쥬집)에서 도보 1~2분<br>
+이용료: 입장 및 족욕 무료 (온천 계란은 유료)</div>
+<div class="bt">조잔케이 온천의 시조인 '조잔' 스님의 탄생 200주년을 기념해 만든 마을 중심 공원<br>
+족욕과 온천 계란 체험, 그리고 마을의 상징인 '갓파'를 가장 많이 만날 수 있는 곳</div>
+<div class="sub-ttl" style="margin-top:10px">주요 포인트</div>
+<div class="bt"><strong>갓파 대왕 & 갓파</strong><br>
+갓파 대왕 동상: 공원 입구 부근의 메인 포토존<br>
+공원 길목마다 다양한 포즈의 작은 갓파 조각상들이 숨어 있어 찾는 재미가 있음<br>
+<strong>온천 계란 체험</strong><br>
+공원 내 가게나 편의점에서 계란을 구입(3알 약 150~200엔)해 온천물에 15~20분 담가두면 반숙 계란 완성<br>
+<strong>무료 족욕탕 ⭐</strong><br>
+4명이 옹기종기 앉아 따듯한 온천에 발 담그고 여독을 풀기 좋음</div>
+<div class="warn">⚠️ 료칸에서 꼭 개별 수건을 챙겨 나오기<br>
+물이 생각보다 뜨거울 수 있으니 주의</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 후타미 족욕탕 (二見の湯)</div>
+<div class="cmeta">위치: 겐센 공원에서 출렁다리 방향으로 도보 3~5분 (현수교 입구 바로 옆)<br>
+이용료: 무료</div>
+<div class="bt">겐센 공원에서 출렁다리로 가는 길목인 '후타미 공원' 안에 숨겨진 작은 족욕탕<br>
+겐센 공원보다 인적이 드물고 숲에 둘러싸여 있어 훨씬 고즈넉한 분위기를 자랑<br>
+숲속 노천 온천 같은 프라이빗한 느낌<br>
+후타미 출렁다리에 들어가기 전, 혹은 돌아 나오는 길에 잠시 쉬어가기 최적의 장소</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 후타미 출렁다리 (Futami Tsuribashi)</div>
+<div class="cmeta">위치: 겐센 공원에서 산책로 따라 도보 5~8분 / 료칸에서 도보 15분<br>
+이용료: 무료</div>
+<div class="bt">조잔케이 하면 가장 먼저 떠오르는 빨간 출렁다리 (붉은 현수교)<br>
+도요히라강 계곡과 어우러진 절경 덕분에 사계절 내내 관광객들의 발길이 끊이지 않는 최고의 명소<br>
+<strong>포토 타임 ⭐</strong><br>
+다리 중간에서 계곡 아래를 배경으로 가족 단체 사진 찍기<br>
+다리 건너편 초입까지만 가볍게 구경하고 돌아오는 코스 추천</div>
+<div class="warn">⚠️ 다리가 약간 흔들리니 스마트폰을 떨어뜨리지 않게 조심<br>
+곰 주의 표지판이 있으나 사람 많은 산책길로만 다니면 낮 시간대엔 안전</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 조잔케이 신사 (Jozankei Shrine)</div>
+<div class="cmeta">위치: 출렁다리에서 도보 약 10~12분 / 료칸 바로 맞은편<br>
+이용료: 무료 (자유 참배)</div>
+<div class="bt">마을을 지키는 수호신을 모시는 곳으로, 숲에 둘러싸여 있어 신비롭고 고즈넉한 분위기<br>
+료칸(스이잔테이) 바로 근처라 산책의 마무리를 장식하기 좋다<br>
+<strong>길안내</strong><br>
+후타미 출렁다리 → 후타미 족욕탕 → 조잔 겐센 공원 → 다시 큰길(다이코쿠야 앞)로 복귀 (왔던 길 거꾸로)<br>
+료칸 방향(오르막)으로 200m 정도 올라가면 오른쪽에 커다란 돌기둥(∏)과 계단이 보임 → 조잔케이 신사 입구<br>
+<strong>포토 타임</strong><br>
+조용히 소원을 빌거나 가족들과 차분하게 사진 찍기 좋음</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">15:00 – 15:20</span><span class="sec-ttl">료칸 체크인 (스이잔테이) 🏨</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">프런트에서 미리 맡겨둔 짐 찾고 체크인<br>
+짐 정리 & 객실 둘러보기</div>
+<div class="card">
+<div class="cname">조잔케이 다이치 호텔 스이잔테이 (定山渓第一寶亭留 翠山亭)</div>
+<div class="cmeta">주소: 〒061-2303 Hokkaido, Sapporo, Minami Ward, Jozankeionsennishi, 3 Chome-105<br>
+전화: +81 11-598-2141<br>
+체크인: 오후 3:00 / 체크아웃: 오전 11:00</div>
+<div class="bt">캐주얼한 객실에 평면 TV와 미니 냉장고 구비<br>
+대부분의 객실에는 다다미, 이불, 전통 접이식 탁상이 갖춰져 있다<br>
+편의시설로는 우아한 레스토랑, 노래방, 도자기 갤러리가 있는 아늑한 바<br>
+목재 욕조가 비치된 천연 온천탕도 이용할 수 있다</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">15:20 – 17:30</span><span class="sec-ttl">휴식 & 자유시간 ♨️</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">휴식 & 자유시간<br>
+료칸 내부(온천, 라운지, 갤러리, 서점 등)와 료칸 외부(관광, 쇼핑, 산책 등)에서 각자 즐기기</div>
+
+<div class="sub-ttl">[ 료칸 내부 ]</div>
+
+<div class="card">
+<div class="cname">■ 유카타 착상</div>
+<div class="bt">객실에 유카타 & 겉옷(하오리) 제공<br>
+유카타로 갈아입고 돌아다니기 (료칸 감성 핵심 중 하나, 료칸 내부·외부 모두 가능)<br>
+로비, 온천, 라운지 산책 다녀도 자연스러움</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 온천 (식전 온천 강력 추천!)</div>
+<div class="bt">체크인 후 바로 옷을 갈아입고 첫 번째 온천하기<br>
+저녁을 먹고 바로 온천을 하면 소화에 방해가 되고 심장에 무리가 갈 수 있다<br>
+식사 전 온천은 혈액 순환을 도와 가이세키 요리를 더 맛있게 느끼게 해준다<br>
+노천탕에서 숲을 보며 피로 풀기</div>
+<div class="sub-ttl" style="margin-top:10px">스이잔테이 온천 종류</div>
+
+<div class="card">
+<div class="cname">본관 대욕탕 (남녀 구분) - 무료 ⭐ 추천</div>
+<div class="cmeta">이용 시간: 13:00~새벽 3:00 / 오전 5:00~10:00 (새벽 3~5시 청소)<br>
+위치: 본관 2층 & 3층 (매일 남·녀 탕의 위치 변경되니 확인할 것)</div>
+<div class="bt">규모가 크고 사우나, 노천탕이 갖춰져 있다<br>
+여섯 개 욕조 구성으로 자쿠지, 냉탕, 노천탕, 사우나 포함<br>
+남녀 탕이 시간대별로 바뀌기도 하니 입구 표시를 꼭 확인하기<br>
+물: 일본식 전통 온천수(A부 온천 = 염화물 온천) — 몸을 깊게 데워주는 타입이라 피로회복에 좋다</div>
+</div>
+
+<div class="card">
+<div class="cname">별관 모리노유 대욕탕 (남녀 구분) - 무료 ⭐ 추천</div>
+<div class="cmeta">이용시간: 15:00~22:00 (라스트 입장 21:30) / 06:00~10:00 (라스트 입장 09:00)<br>
+위치: 호텔 건물에서 조금 걸어 내려가면 있는 숲속 별채</div>
+<div class="bt">스이잔테이의 하이라이트<br>
+별채처럼 떨어져 있는 노천탕인데, 숲에 둘러싸인 채로 온천을 할 수 있어 분위기가 압도적<br>
+5월의 싱그러운 신록을 보며 하는 낮 온천이 최고<br>
+온천 후에 쉴 수 있는 공간에서 무료 우유나 차를 제공하기도 한다<br>
+자연 속 실내+실외탕<br>
+대욕장과는 또 다른 매력이니 낮과 밤 두 번 가보기<br>
+특히 밤에 가는 것을 추천 — 가장 분위기 좋을 시간대<br>
+온도는 욕조마다 약 38~42℃로 다르게 설정돼 있어서 취향에 맞게 고를 수 있다<br>
+물: 온천 여과기를 거치지 않은 '원천 흘려보내기(가케나가시)' 방식</div>
+<div class="warn">⚠️ 모리노유는 수건·어메니티 없으니 챙겨갈 것!</div>
+</div>
+
+<div class="card">
+<div class="cname">객실에 있는 개별탕 (프라이빗) - 무료</div>
+<div class="cmeta">위치: 객실 내</div>
+<div class="bt">온천 포함 객실이라면, 언제든 원할 때 프라이빗하게 즐기면 됨</div>
+</div>
+
+<div class="card">
+<div class="cname">칸잔노유 (실내) 전세탕 - 3,850엔 (VAT포함)</div>
+<div class="cmeta">위치: 본관 6층</div>
+<div class="bt">가족탕(전세탕) 이용을 원하면, 체크인 시 가장 먼저 비어 있는 시간을 선점하기</div>
+</div>
+
+<div class="card">
+<div class="cname">묘타이노유 (실외) 전세탕 - 3,850엔 (VAT포함)</div>
+<div class="cmeta">위치: 본관 7층</div>
+<div class="bt">가족탕(전세탕) 이용을 원하면, 체크인 시 가장 먼저 비어 있는 시간을 선점하기<br>
+가족탕은 실내탕 1곳, 노천탕 2곳으로 총 3곳<br>
+24시간 이용 가능, 예약제</div>
+</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 라운지: 고소(古窓)</div>
+<div class="cmeta">위치: 호텔 2층 (레스토랑과 같은 층에 있음, 2층 엘리베이터에서 내려 반 층 아래 내려가면 식당·라운지 쪽)</div>
+<div class="bt">숙박객에게 시간대별로 제공되는 주류·간식을 자유롭게 즐기는 공간<br>
+24시간 셀프 티/커피를 무료로 제공<br>
+이곳의 라운지는 투숙객의 거실 같은 곳<br>
+온천 후 노른노른한 상태로 '고소' 라운지에 가서 무료 차와 다과를 즐기며 창밖 풍경 보기<br>
+벽난로가 있고 고즈넉한 분위기라 책을 읽거나 멍 때리기 좋다</div>
+<div class="sub-ttl" style="margin-top:10px">라운지에서 즐길 것들</div>
+<div class="bt"><strong>말차 테린느 抹茶テリーヌ</strong><br>
+라운지 '고소'의 시그니처 디저트로 유명<br>
+<strong>밤의 니혼슈 바 Sake Bar</strong><br>
+이 호텔의 가장 큰 매력<br>
+홋카이도 지역의 유명 사케들을 맛볼 수 있다<br>
+독한 술이 부담스럽다면 사케에 얼음을 넣어 온더락으로 즐기거나, 함께 비치된 간단한 견과류와 함께 마시기<br>
+5월의 밤바람을 느끼며 화로 근처에서 마시는 술은 각별하다<br>
+<strong>이로리(화로)에서 굽는 간식</strong><br>
+라운지 중앙에는 실제 나무 타는 냄새가 나는 화로가 있다<br>
+특정 시간대에 직원이 이곳에서 감자를 굽거나 떡을 굽는 퍼포먼스를 하며 나눠주기도 한다<br>
+이 냄새와 분위기 자체가 '료칸 여행'의 정수<br>
+<strong>셀프 드립 커피 코너</strong><br>
+라운지 한편에 원두와 그라인더가 비치되어 있는 경우가 많다<br>
+귀찮더라도 직접 원두를 갈아 드립해서 마시기<br>
+밖으로 보이는 숲 뷰를 보며 천천히 커피를 내리는 시간이 가장 힐링되는 순간</div>
+<div class="sub-ttl" style="margin-top:12px">시간대별 제공 서비스</div>
+<div class="time-lbl">05:00 – 18:00</div>
+<div class="bt">웰컴 티 & 다과 타임: 직접 구운 수제 쿠키와 과일 차, 커피, 주스 제공</div>
+<div class="time-lbl">13:00</div>
+<div class="bt">라운지 오픈, 커피·홍차 프리드링크 상시 제공</div>
+<div class="time-lbl">15:30</div>
+<div class="bt">「하레토케 양과자점」의 피카(Fika) 시작: 스웨덴식 커피타임으로 여러 종류의 케이크와 디저트류가 무료로 제공</div>
+<div class="tip">💡 없어지면 종료라 일찍 가는 게 좋음</div>
+<div class="time-lbl">16:00</div>
+<div class="bt">수이잔 치즈케이크 추가 제공: 말차 치즈케이크로 달지 않고 말차향이 은은한 촉촉한 케이크. 무료 제공, 소진 시 종료</div>
+<div class="time-lbl">17:00 – 18:00</div>
+<div class="bt">비어 타임: 맥주 또는 총주방장의 호지차 밀크 제공, 직원이 고구마 칩스를 별도로 가져다주기도 한다</div>
+<div class="time-lbl">18:00 – 19:30</div>
+<div class="bt">식전주(Aperitif) 타임: 가이세키 석식을 먹기 전, 가벼운 화이트 와인이나 스파클링 와인을 즐길 수 있다</div>
+<div class="time-lbl">20:00 – 23:00</div>
+<div class="bt">나이트 라운지 하이라이트: 사케(니혼슈), 증류주(쇼추), 위스키 등 다양한 주류 프리드링크 바 시작<br>
+홋카이도 지역 사케, 맥주, 하이볼, 사워 등 다양한 주류가 줄줄이 놓인다</div>
+<div class="tip">💡 밤 8시 이후 사케 타임에는 좋은 창가 자리나 화로 주변 자리가 금방 찬다<br>
+석식을 18:00에 일찍 드시고 20:00 오픈에 맞춰 가시는 것을 추천</div>
+<div class="time-lbl">21:00 – 소진 시</div>
+<div class="bt">야식 서비스: 차즈케(찻물에 만 밥)나 구운 주먹밥, 또는 홋카이도산 구운 감자 같은 간단한 야식이 나온다</div>
+<div class="time-lbl">06:00 – 11:00</div>
+<div class="bt">모닝 커피 & 차: 체크아웃 전 신선한 홋카이도 우유와 향긋한 드립 커피를 즐길 수 있다</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 도자기 갤러리와 바(Bar)</div>
+<div class="bt">호텔 내부 곳곳에 전시된 수준 높은 도자기들은 감상용일 뿐만 아니라 실제 식사 시 사용하는 식기들과도 연결<br>
+조용히 사색하고 싶다면 1층의 아늑한 바에서 위스키 한 잔을 추천</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 후로야 서점 (風呂屋書店)</div>
+<div class="cmeta">이용시간: 13:00~23:00 / 다음날 7:00~11:00<br>
+투숙객 무료</div>
+<div class="bt">라운지 옆 부대시설<br>
+130㎡ 공간에 약 2,500권의 책이 비치된 공간</div>
+</div>
+
+<div class="sub-ttl" style="margin-top:16px">[ 료칸 외부 ] 마을 조망 & 동네 산책 & 휴식</div>
+
+<div class="card">
+<div class="cname">■ 유카타 입고 동네 산책</div>
+<div class="bt">유카타 위에 겉옷(하오리)을 꼭 챙겨 입고 나가기</div>
+<div class="warn">⚠️ 기온: 5월 말의 조잔케이는 낮에는 18~22°C 정도로 쾌적하지만, 해발 고도가 있어 밤에는 10°C 이하로 뚝 떨어진다<br>
+외부 산책 시 가벼운 바람막이가 필요하다 (감기 조심!)</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 츠키미교 (月見橋, 월견교)</div>
+<div class="bt">수이잔테이에서 큰길로 조금만 내려오면 있는 다리<br>
+료칸에서 도보 3분<br>
+다리 위에 가로등이 잘 되어 있고, 다리 양옆으로 늘어선 대형 료칸들의 불빛이 계곡 물에 비치는 풍경이 꽤 근사</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 국도 230호선 인도 따라 걷기</div>
+<div class="bt">수이잔테이에서 나와 큰길(인도)을 따라 마을을 산책하기<br>
+인도가 넓고 마을 풍경을 구경하며 걷기 좋다<br>
+로손, 패밀리마트 등 편의점도 이 길목에 있으니 필요한 것 미리 챙겨두기</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">18:00 – 20:00</span><span class="sec-ttl">저녁 식사 🍽</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">저녁 식사 (가이세키 코스 요리)</div>
+<div class="tip">💡 바 테이블 자리로 예약하기 (음식 만드는 거 지켜볼 수 있게)</div>
+<div class="card">
+<div class="cname">가이세키(懐石) 코스 요리 <span class="bdg bdg-g">예약 완료</span></div>
+<div class="bt">제철 식재료를 사용한 고급스러운 일식 코스 요리</div>
+<div class="sub-ttl" style="margin-top:10px">메뉴</div>
+<div class="cat-lbl">에피타이저</div>
+<div class="bt">단호박 플랑 (Pumpkin flan)<br>
+간장 육수 젤리를 곁들인 일본식 고등어<br>
+말쥐치 살로 감싼 우엉<br>
+포르치니 버섯과 구운 밤<br>
+연어 루이베(냉동 연어 회), 비단 달걀 크레페로 감싼 전복</div>
+<div class="cat-lbl">사시미</div>
+<div class="bt">참치, 보탄새우(모란새우), 오징어<br>
+볼락, 북방조개</div>
+<div class="cat-lbl">튀김</div>
+<div class="bt">파래를 곁들인 순무<br>
+일본 마 (산마)<br>
+시소 잎으로 감싼 연어와 부드러운 대구 정소(이리)</div>
+<div class="cat-lbl">찜</div>
+<div class="bt">은어 도미, 우엉 두부<br>
+다이코쿠 시메지 버섯, 버섯 실키 소스</div>
+<div class="cat-lbl">구이</div>
+<div class="bt">카미후라노 유산 돈육 (Kami Furano heritage pork)<br>
+가지, 양파<br>
+초피(Japanese pepper), 겨자 미소 소스</div>
+<div class="cat-lbl">식사</div>
+<div class="bt">니키초 쌀밥, 미소 된장국<br>
+절임 채소 (츠케모노)</div>
+<div class="cat-lbl">디저트</div>
+<div class="bt">우유 푸딩과 서양배 잼<br>
+수제 젤라또</div>
+<div class="tip">💡 홋카이도 제철 해산물과 신선한 재료로 만든 코스 요리, 시즌이나 철에 따라 약간의 변동 사항 있을 수 있음<br>
+💡 가이세키는 음식이 천천히 나오기 때문에 홋카이도 지역 사케(니혼슈)나 삿포로 클래식 생맥주를 곁들이면 훨씬 풍미가 좋다<br>
+💡 조용한 분위기에서 한 점씩 음미하며 약 1시간 30분~2시간 정도 천천히 식사를 즐기기<br>
+💡 양이 꽤 많은 편이라 체크인 후 간식 너무 많이 먹지 말 것</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">20:00 – 23:00</span><span class="sec-ttl">휴식 & 자유시간 ♨️</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">소화 겸 밤 산책 & 식후 온천</div>
+<div class="bt">식사 후 바로 눕지 말고 호텔 내부 갤러리를 구경하거나 밤의 동네를 살짝 걷는 것도 좋다<br>
+자유롭게 료칸 내부 시설(온천, 라운지, 도자기 갤러리와 바, 후로야 서점 등) 이용하거나 료칸 외부(동네 산책, 편의점 방문 등)에서 시간 보내기</div>
+<div class="warn">⚠️ 조잔케이는 산속이라 밤 8시쯤 되면 공기가 꽤 차갑고 아주 깜깜하다<br>
+유카타 위에 겉옷(하오리)을 꼭 챙겨 입고, 외부 산책 시 가벼운 바람막이가 필요하다 (감기 조심!)<br>
+⚠️ 밤에 신사나 공원은 위험하니까 가지 말 것</div>
+
+<div class="sub-ttl" style="margin-top:14px">[ 산책 ]</div>
+
+<div class="card">
+<div class="cname">■ 츠키미교 (月見橋, 월견교)</div>
+<div class="bt">수이잔테이에서 큰길로 조금만 내려오면 있는 다리<br>
+료칸에서 도보 3분, 가장 만만하고 안전한 산책 코스<br>
+다리 위에 가로등이 잘 되어 있고, 다리 양옆으로 늘어선 대형 료칸들의 불빛이 계곡 물에 비치는 풍경이 꽤 근사</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 국도 230호선 인도 따라 걷기</div>
+<div class="bt">수이잔테이에서 나와서 로손 편의점 방향으로 큰길(인도)을 따라 쭉 걷기<br>
+인도가 넓고 가로등이 밝다, 오가는 차들이 있어 무섭지 않다<br>
+로손을 지나 조금 더 내려가면 조잔케이 관광안내소 근처까지 갔다가 돌아오면 왕복 20~30분 정도로 소화시키기에 딱 적당한 운동량</div>
+</div>
+
+<div class="sub-ttl" style="margin-top:14px">[ 편의점 ]</div>
+<div class="bt">식후 간식, 이따가 먹을 야식, 내일 아침에 먹을 간식 정도 간단하게 사기에 좋다</div>
+
+<div class="card">
+<div class="cname">■ 로손 (LAWSON) 조잔케이온센점</div>
+<div class="cmeta">료칸에서 도보 약 3~5분 / 영업: 24시간</div>
+<div class="bt">디저트와 푸딩의 강자로, '모찌' 식감 제품이 필수</div>
+<div class="cat-lbl">냉장 디저트 코너</div>
+<div class="mi">모찌롤(약 318엔) : 떡처럼 쫀득한 빵과 달콤한 우유 크림의 조합</div>
+<div class="mi">모찌뿌요(약 113~199엔) : 쫄깃한 식감의 빵 속에 우유 크림이 든 디저트</div>
+<div class="mi">모찌타이(약 140~150엔) : 떡 같은 식감에 커스터드 크림이 든 붕어빵 모양 디저트</div>
+<div class="mi">오하요 쟈지 푸딩(약 168~190엔) : 저지우유로 만든 진하고 부드러운 우유맛 푸딩</div>
+<div class="mi">나메라카 푸딩(약 133~155엔) : 바닐라향 가득하고 크리미한 커스터드 푸딩</div>
+<div class="cat-lbl">과자 코너</div>
+<div class="mi">자갸비(약 160~190엔) : 홋카이도 감자로 만든 바삭한 식감의 스틱 과자</div>
+<div class="mi">이카후라이 과자(약 108엔) : 오징어 맛이 나는 바삭하고 짭짤한 튀김 과자</div>
+<div class="cat-lbl">아이스크림 코너 (냉동)</div>
+<div class="mi">오하요 크림브륄레 아이스크림(약 368엔) : 바닐라 아이스크림 위 설탕 코팅을 깨트려 먹는 겉바속촉 아이스크림</div>
+<div class="cat-lbl">마치카페(MACHI café) 메뉴 (카운터)</div>
+<div class="mi">아이스 우지 말차(288엔) : 전통 차 브랜드 '모리한'의 차 장인이 선정한 우지 말차와 마치카페의 정성들인 우유로, 말차의 감칠맛+단맛을 줄인 아이스 말차 라떼 (5월 19일부터 출시)</div>
+<div class="mi">말차 디저트 : 말차 밀크롤 케이크, 진한 말차 쿠키 슈, 부드러운 모찌 팬케이크 등 5월 19일부터 순차적으로 출시</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 패밀리마트 (FamilyMart) 조잔케이점</div>
+<div class="cmeta">로손에서 도보 약 7~10분 / 료칸에서 도보 15분 / 영업: 24시간</div>
+<div class="bt">로손보다 조금 더 규모가 크고 주차장이 넓은 편</div>
+<div class="cat-lbl">냉장 신선식품/디저트 코너</div>
+<div class="mi">계란 타마고 샌드위치(약 268엔) : 고소하고 부드러운 계란 소가 듬뿍 든 샌드위치</div>
+<div class="mi">수플레 푸딩(약 320엔) : 부드럽고 쌉싸름한 카라멜 푸딩 위에 폭신폭신하고 부드러운 치즈 수플레 케이크가 통째로 올라가 있다</div>
+<div class="mi">오하요 쟈지 푸딩(약 180~190엔) : 저지우유를 사용해 매우 진하고 고소한 맛</div>
+<div class="mi">커스터드 푸딩(약 160~180엔) : 정석적인 달콤하고 부드러운 맛의 푸딩</div>
+<div class="cat-lbl">과자 코너</div>
+<div class="mi">이카후라이 과자(약 108엔) : 중독성 있는 짭짤한 오징어 과자</div>
+<div class="cat-lbl">아이스크림 코너 (냉동)</div>
+<div class="mi">오하요 크림브륄레 아이스크림(약 368엔) : 바닐라 아이스크림 위 설탕 코팅을 깨트려 먹는 겉바속촉 아이스크림</div>
+</div>
+
+<div class="sub-ttl" style="margin-top:14px">[ 온천 ] 식후 밤 온천</div>
+<div class="bt">자기 직전, 별채 노천탕 '모리노유'에서 밤하늘을 보며 마지막 온천을 하면 잠이 아주 잘 온다<br>
+본관 대욕탕, 객실에 있는 개별탕 온천도 추천, 취향에 맞게 선택</div>
+
+<div class="card">
+<div class="cname">별관 모리노유 대욕탕 (남녀 구분) - 무료 ⭐ 추천</div>
+<div class="cmeta">이용시간: 15:00~22:00 (라스트 입장 21:30) / 06:00~10:00 (라스트 입장 09:00)<br>
+위치: 호텔 건물에서 조금 걸어 내려가면 있는 숲속 별채</div>
+<div class="bt">특히 밤에 가는 것을 추천 — 가장 분위기 좋을 시간대<br>
+별채처럼 떨어져 있는 노천탕인데, 숲에 둘러싸인 채로 온천을 할 수 있어 분위기가 압도적<br>
+5월의 싱그러운 신록을 보며 하는 낮 온천이 최고<br>
+온천 후에 쉴 수 있는 공간에서 무료 우유나 차를 제공하기도 한다<br>
+자연 속 실내+실외탕<br>
+온도는 욕조마다 약 38~42℃로 다르게 설정돼 있어서 취향에 맞게 고를 수 있다<br>
+물: 온천 여과기를 거치지 않은 '원천 흘려보내기(가케나가시)' 방식</div>
+<div class="warn">⚠️ 모리노유는 수건·어메니티 없으니 챙겨갈 것!</div>
+</div>
+
+<div class="card">
+<div class="cname">본관 대욕탕 (남녀 구분) - 무료</div>
+<div class="cmeta">이용 시간: 13:00~새벽 3:00 / 오전 5:00~10:00 (새벽 3~5시 청소)<br>
+위치: 본관 2층 & 3층 (매일 남·녀 탕의 위치 변경되니 확인할 것)</div>
+<div class="bt">규모가 크고 사우나, 노천탕이 갖춰져 있다<br>
+여섯 개 욕조 구성으로 자쿠지, 냉탕, 노천탕, 사우나 포함<br>
+남녀 탕이 시간대별로 바뀌기도 하니 입구 표시를 꼭 확인하기<br>
+물: 일본식 전통 온천수(A부 온천 = 염화물 온천) — 몸을 깊게 데워주는 타입이라 피로회복에 좋다</div>
+</div>
+
+<div class="card">
+<div class="cname">객실에 있는 개별탕 (프라이빗) - 무료</div>
+<div class="cmeta">위치: 객실 내</div>
+<div class="bt">온천 포함 객실이라면 언제든 원할 때 프라이빗하게 즐기면 됨</div>
+</div>
+
+<div class="card">
+<div class="cname">칸잔노유 (실내) 전세탕 - 3,850엔 (VAT포함)</div>
+<div class="cmeta">위치: 본관 6층</div>
+<div class="bt">가족탕(전세탕) 이용을 원하면, 체크인 시 가장 먼저 비어 있는 시간을 선점하기</div>
+</div>
+
+<div class="card">
+<div class="cname">묘타이노유 (실외) 전세탕 - 3,850엔 (VAT포함)</div>
+<div class="cmeta">위치: 본관 7층</div>
+<div class="bt">가족탕(전세탕) 이용을 원하면, 체크인 시 가장 먼저 비어 있는 시간을 선점하기<br>
+가족탕은 실내탕 1곳, 노천탕 2곳으로 총 3곳<br>
+24시간 이용 가능, 예약제</div>
+</div>
+
+<div class="sub-ttl" style="margin-top:14px">[ 라운지 ] 라운지에서 야식 및 휴식 즐기기</div>
+<div class="bt">온천 후 노른노른한 상태로 '고소' 라운지에 가서 무료 차와 다과를 즐기며 창밖 풍경 보기<br>
+벽난로가 있고 고즈넉한 분위기라 책을 읽거나 멍 때리기 좋다</div>
+
+<div class="card">
+<div class="cname">■ 라운지: 고소(古窓)</div>
+<div class="cmeta">위치: 호텔 2층 (레스토랑과 같은 층에 있음, 2층 엘리베이터에서 내려 반 층 아래 내려가면 식당·라운지 쪽)</div>
+<div class="bt">숙박객에게 시간대별로 제공되는 주류·간식을 자유롭게 즐기는 공간<br>
+24시간 셀프 티/커피를 무료로 제공<br>
+이곳의 라운지는 투숙객의 거실 같은 곳<br>
+온천 후 노른노른한 상태로 '고소' 라운지에 가서 무료 차와 다과를 즐기며 창밖 풍경 보기<br>
+벽난로가 있고 고즈넉한 분위기라 책을 읽거나 멍 때리기 좋다</div>
+<div class="sub-ttl" style="margin-top:10px">라운지에서 즐길 것들</div>
+<div class="bt"><strong>말차 테린느 抹茶テリーヌ</strong><br>
+라운지 '고소'의 시그니처 디저트로 유명<br>
+<strong>밤의 니혼슈 바 Sake Bar</strong><br>
+이 호텔의 가장 큰 매력<br>
+홋카이도 지역의 유명 사케들을 맛볼 수 있다<br>
+독한 술이 부담스럽다면 사케에 얼음을 넣어 온더락으로 즐기거나, 함께 비치된 간단한 견과류와 함께 마시기<br>
+5월의 밤바람을 느끼며 화로 근처에서 마시는 술은 각별하다<br>
+<strong>이로리(화로)에서 굽는 간식</strong><br>
+라운지 중앙에는 실제 나무 타는 냄새가 나는 화로가 있다<br>
+특정 시간대에 직원이 이곳에서 감자를 굽거나 떡을 굽는 퍼포먼스를 하며 나눠주기도 한다<br>
+이 냄새와 분위기 자체가 '료칸 여행'의 정수<br>
+<strong>셀프 드립 커피 코너</strong><br>
+라운지 한편에 원두와 그라인더가 비치되어 있는 경우가 많다<br>
+귀찮더라도 직접 원두를 갈아 드립해서 마시기<br>
+밖으로 보이는 숲 뷰를 보며 천천히 커피를 내리는 시간이 가장 힐링되는 순간</div>
+<div class="sub-ttl" style="margin-top:12px">시간대별 제공 서비스</div>
+<div class="time-lbl">05:00 – 18:00</div>
+<div class="bt">웰컴 티 & 다과 타임: 직접 구운 수제 쿠키와 과일 차, 커피, 주스 제공</div>
+<div class="time-lbl">13:00</div>
+<div class="bt">라운지 오픈, 커피·홍차 프리드링크 상시 제공</div>
+<div class="time-lbl">15:30</div>
+<div class="bt">「하레토케 양과자점」의 피카(Fika) 시작: 스웨덴식 커피타임으로 여러 종류의 케이크와 디저트류가 무료로 제공</div>
+<div class="tip">💡 없어지면 종료라 일찍 가는 게 좋음</div>
+<div class="time-lbl">16:00</div>
+<div class="bt">수이잔 치즈케이크 추가 제공: 말차 치즈케이크로 달지 않고 말차향이 은은한 촉촉한 케이크. 무료 제공, 소진 시 종료</div>
+<div class="time-lbl">17:00 – 18:00</div>
+<div class="bt">비어 타임: 맥주 또는 총주방장의 호지차 밀크 제공, 직원이 고구마 칩스를 별도로 가져다주기도 한다</div>
+<div class="time-lbl">18:00 – 19:30</div>
+<div class="bt">식전주(Aperitif) 타임: 가이세키 석식을 먹기 전, 가벼운 화이트 와인이나 스파클링 와인을 즐길 수 있다</div>
+<div class="time-lbl">20:00 – 23:00</div>
+<div class="bt">나이트 라운지 하이라이트: 사케(니혼슈), 증류주(쇼추), 위스키 등 다양한 주류 프리드링크 바 시작<br>
+홋카이도 지역 사케, 맥주, 하이볼, 사워 등 다양한 주류가 줄줄이 놓인다</div>
+<div class="tip">💡 밤 8시 이후 사케 타임에는 좋은 창가 자리나 화로 주변 자리가 금방 찬다<br>
+석식을 18:00에 일찍 드시고 20:00 오픈에 맞춰 가시는 것을 추천</div>
+<div class="time-lbl">21:00 – 소진 시</div>
+<div class="bt">야식 서비스: 차즈케(찻물에 만 밥)나 구운 주먹밥, 또는 홋카이도산 구운 감자 같은 간단한 야식이 나온다</div>
+<div class="time-lbl">06:00 – 11:00</div>
+<div class="bt">모닝 커피 & 차: 체크아웃 전 신선한 홋카이도 우유와 향긋한 드립 커피를 즐길 수 있다</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 도자기 갤러리와 바(Bar)</div>
+<div class="bt">호텔 내부 곳곳에 전시된 수준 높은 도자기들은 감상용일 뿐만 아니라 실제 식사 시 사용하는 식기들과도 연결<br>
+조용히 사색하고 싶다면 1층의 아늑한 바에서 위스키 한 잔을 추천</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 후로야 서점 (風呂屋書店)</div>
+<div class="cmeta">이용시간: 13:00~23:00 / 다음날 7:00~11:00<br>
+투숙객 무료</div>
+<div class="bt">라운지 옆 부대시설<br>
+130㎡ 공간에 약 2,500권의 책이 비치된 공간</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">23:00 – 00:00</span><span class="sec-ttl">일과 마무리 & 취침</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">료칸 복귀<br>
+샤워 및 휴식<br>
+취침</div>
+</div>
+
+</div>
+<div class="dp" id="dp3">
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">05:00 – 10:00</span><span class="sec-ttl">온천 ♨️</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">새벽 온천 & 아침 온천<br>
+만약 일찍 일어나서 추가 온천 즐기고 싶으면 각자 이용해 보지 못한 탕에서 목욕<br>
+사람이 거의 없어 혼자서 조용하고 평화롭고 여유롭게 즐길 수 있음<br>
+더 자고 싶은 사람은 생략</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">07:50 – 09:00</span><span class="sec-ttl">기상 & 준비</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">기상<br>
+준비 (세안, 샤워, 화장, 옷 갈아입기 등)</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">06:00 – 09:50</span><span class="sec-ttl">아침 식사 🍞</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">라운지에서 간단하게 아침 식사<br>
+베이커리, 커피, 주스 등 무료 제공</div>
+<div class="card">
+<div class="cname">시간대별 제공 서비스</div>
+<div class="time-lbl">06:00 – 11:00</div>
+<div class="bt">모닝 커피 & 차: 체크아웃 전 신선한 홋카이도 우유와 향긋한 드립 커피를 즐길 수 있다</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">09:50 – 10:10</span><span class="sec-ttl">료칸 체크아웃 🏨</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">10:00에 료칸 체크아웃<br>
+짐 챙겨서 료칸(조잔케이 다이치 호텔 스이잔테이) 떠나기</div>
+<div class="warn">⚠️ 체크아웃 시간 10:00 — 방에서 적어도 09:50에는 짐 전부 들고 나와야 함</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">10:10 – 11:40</span><span class="sec-ttl">료칸 → 삿포로 이동 🚌</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">갓파라이너(조잔케이 온천 마을과 삿포로 시내를 연결하는 예약제 관광 셔틀버스)로 이동<br>
+료칸(조잔케이 다이치 호텔 스이잔테이) 앞 정류장 → 버스 탑승 → 삿포로(오도리 니시 5초메 정류장)</div>
+<div class="warn">⚠️ 10:30에 출발하는 버스이므로 최소한 10~20분 전에는 탑승 완료해야 함!</div>
+<div class="card">
+<div class="cname">갓파라이너 (かっぱライナー) <span class="bdg bdg-g">예약 완료</span></div>
+<div class="bt">인원 4명 / 약 60분 소요<br>
+탑승 장소: 조잔케이 다이이치 호텔 스이잔테이 앞 (료칸 앞에서 바로 탑승)<br>
+도착 장소: 오도리 니시 5초메 정류장<br>
+요금: 편도 1,260엔 (인터넷 예약 기준)</div>
+<div class="warn">⚠️ 현금 지참 필수 (IC카드 단말 없는 차량 있음)</div>
+<div class="tip">💡 체크아웃 후 바로 버스 탑승<br>
+💡 캐리어 있어도 갓파라이너라 짐 걱정 없음<br>
+💡 출발 10~20분 전에 탑승 장소 앞 대기 권장</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">11:40 – 12:00</span><span class="sec-ttl">버스 정류장 → 삿포로역 이동 🚇</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">지하철로 이동<br>
+버스 정류장(삿포로 오도리 니시 5초메 / 도보 5분) → 오도리역 (지하철역 1정거장 / 약 3분) → 삿포로역 도착<br>
+캐리어 있으니 지하철 추천<br>
+지하철 요금 210엔</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">12:00 – 12:40</span><span class="sec-ttl">삿포로역 → 신치토세공항역 이동 🚇</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">JR 쾌속 에어포트 이용</div>
+<div class="card">
+<div class="sub-ttl">탑승 방법</div>
+<div class="bt">삿포로역 JR 개찰구 → 쾌속 에어포트 (신치토세공항 방면) 탑승 → 신치토세공항역 하차 (종점)</div>
+<div class="sub-ttl" style="margin-top:10px">소요시간 & 요금</div>
+<div class="bt">소요시간 약 37분 / 요금 1,150엔 (자유석)<br>
+840엔 추가하면 'U-Seat' 지정석 탑승 가능</div>
+<div class="sub-ttl" style="margin-top:10px">주의사항</div>
+<div class="bt">쾌속 에어포트는 약 15분 간격으로 운행<br>
+12:00에 딱 맞는 편 없으면 11:50~12:15 사이 편 아무거나 타면 된다<br>
+IC카드(스이카·이코카) 있으면 태그하고 타면 되고, 없으면 자동발매기에서 1,150엔짜리 티켓 구매하면 된다<br>
+월요일 오후는 공항 가는 사람이 많아 자유석은 만석될 수 있다</div>
+</div>
+<div class="tip">💡 삿포로역 발매기에서 지정석(U-Seat)으로 끊으면 캐리어 보관함도 따로 있고 훨씬 편안하게 갈 수 있다 (부모님 효도 포인트!)</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">12:40 – 12:55</span><span class="sec-ttl">신치토세공항역 → 국제선 터미널 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">신치토세공항역 (지하) → 국제선 터미널 3층<br>
+지하에서 에스컬레이터 or 엘리베이터로 올라간 후<br>
+무빙워크 이용해서 국제선 터미널 3층으로 이동<br>
+소요시간 약 10~15분</div>
+<div class="tip">💡 짐(캐리어) 있으니 엘리베이터 이용 추천</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">12:55 – 13:15</span><span class="sec-ttl">출국 수속 (짐 부치기)</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">출국 수속 (신치토세 공항 국제선 터미널 3층)</div>
+<div class="sub-sec"><div class="sub-ttl">1. 체크인 카운터 찾기</div>
+<div class="bt">국제선 터미널 3층 → 대한항공 카운터로 이동</div></div>
+<div class="sub-sec"><div class="sub-ttl">2. 탑승 수속 & 수하물 위탁</div>
+<div class="bt">여권 + 항공권 제시<br>
+캐리어 등 부친 짐 맡기기</div>
+<div class="tip">💡 이 시간대는 한산해서 약 15~20분이면 완료 가능</div></div>
+<div class="card"><div class="cname">부쳐야 하는 짐 (수하물 위탁)</div>
+<div class="mi">캐리어 (대형 짐)</div>
+<div class="mi">100ml 초과 액체류 (샴푸, 화장품 등)</div>
+<div class="mi">날카로운 물건 (가위, 칼 등)</div>
+<div class="mi">면세 봉투로 밀봉된 물건들</div></div>
+<div class="card"><div class="cname">부치면 안 되는 짐 (기내 반입)</div>
+<div class="mi">여권, 지갑, 핸드폰</div>
+<div class="mi">보조배터리, 노트북 (배터리류는 무조건 기내)</div>
+<div class="mi">카메라</div>
+<div class="mi">100ml 이하 액체류 (지퍼백에 담아서)</div>
+<div class="mi">귀중품</div>
+<div class="mi">비행기 안에서 먹을 간식</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">13:15 – 13:25</span><span class="sec-ttl">국제선 터미널 → 식당 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">국제선 터미널 3층 → 국내선 터미널 3층 식당가<br>
+무빙워크 이용해서 빈손으로 이동 (짐 없어서 빠르게 이동 가능)<br>
+소요시간 약 7분</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">13:25 – 14:15</span><span class="sec-ttl">신치토세 공항에서 점심 식사 + 디저트 🍱</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">신치토세 공항에서 점심 식사 + 디저트<br>
+일본에서의 마지막 식사!<br>
+부타동, 우동, 라멘 중에서 기호에 맞게 선택</div>
+<div class="warn">⚠️ 아이스크림은 반드시 보안 통과 전에 다 먹기! 보안 후엔 반입 불가!</div>
+
+<div class="sub-ttl" style="margin-top:4px">식사</div>
+
+<div class="card">
+<div class="cname">■ 드라이브인 이토 부타동 메이진 (ドライブインいとう 豚丼名人)</div>
+<div class="cmeta">위치: 신치토세 공항 국내선 터미널 3층 구루메 월드 (중심부)<br>
+전화: 0123-46-4200<br>
+영업: 평일 11:00–19:00 (라스트오더 18:30) / 토·일·공휴일 11:00–20:00 (라스트오더 19:30)<br>
+예약: 불가 / 웨이팅 있으나 회전율 빠름<br>
+가격대: 1,265엔~</div>
+<div class="bt">홋카이도 도카치·오비히로 발상 부타동 전문점<br>
+숯불에 구운 두툼한 돼지고기에 달콤하면서 깊은 특제 타레가 가득<br>
+고기와 밥이 여러 층으로 쌓이는 볼륨 만점의 메뉴가 특징<br>
+50년 이상의 역사를 가진 노포의 맛<br>
+공항 내 구루메 월드 중심부에 위치, 된장국과 절임 반찬 포함<br>
+테이크아웃도 가능</div>
+<div class="sub-ttl" style="margin-top:10px">추천 메뉴</div>
+<div class="mi">기본 부타동(1,265엔) : 압도적 1위, 시그니처 메뉴, 처음이면 무조건 이걸로</div>
+<div class="mi">고기 1.5배 부타동(1,650엔) : 고기 많이 먹고 싶을 때</div>
+<div class="mi">아부리 치즈 부타동(炙りチーズ豚丼/공항 한정) : 치즈 녹인 공항 한정 메뉴, 젊은 층 인기</div>
+<div class="mi">이계건 부타동 二階建て(1,760엔) : 고기+밥 1.5배, 최고 볼륨</div>
+<div class="mi">미니 부타동 세트(990엔) : 일반의 2/3 사이즈, 가볍게 먹고 싶을 때</div>
+<div class="tip">💡 탁자에 산초·생강 파우더 있으니 취향대로 뿌려서 먹기<br>
+💡 된장국에 생강이 들어가 있어 부타동 진한 맛을 깔끔하게 리셋해줌<br>
+💡 테이크아웃 가능, 시간 없으면 포장해서 기내에서 먹어도 됨<br>
+💡 점심 12시~13시 사이가 가장 붐비니 13:25 방문은 상대적으로 한산함</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 하나마루 우동 (はなまるうどん)</div>
+<div class="cmeta">위치: 국내선 터미널 3층 푸드코트<br>
+영업: 10:00–20:30 / 예약: 불가 / 웨이팅 거의 없음<br>
+가격대: 500엔~</div>
+<div class="bt">가성비 최고의 사누키 우동 체인<br>
+주문 즉시 제공, 시간 촉박할 때 가장 안전한 선택<br>
+각자 원하는 튀김 골라 얹을 수 있어 4인 가족 취향 다르게 먹기 좋음</div>
+<div class="mi">온타마 붓카케 우동 : 수란 터뜨려 비벼 먹는 탄력 있는 면발</div>
+<div class="mi">유부 우동 키츠네 : 깔끔한 국물 맛</div>
+<div class="mi">모둠 튀김(개당 150~200엔) : 원하는 대로 골라 담기</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 에비소바 이치겐 (えびそば 一幻)</div>
+<div class="cmeta">위치: 국내선 터미널 3층 홋카이도 라멘 도장<br>
+영업: 09:00–20:30 (라스트오더 20:30)<br>
+예약: 불가 / 웨이팅 보통 10~30분</div>
+<div class="bt">단새우 머리를 장시간 고아 만든 진한 새우 육수<br>
+새우향이 강렬하고 중독성 있는 맛<br>
+첫날 이미 먹었지만 또 먹고 싶으면 먹기!</div>
+<div class="sub-ttl" style="margin-top:8px">추천 메뉴</div>
+<div class="mi">새우소금라멘 에비시오(1,155엔) : 해산물 풍미 가장 깔끔</div>
+<div class="mi">새우미소라멘 에비미소(1,155엔) : 진하고 깊은 맛</div>
+<div class="mi">새우간장라멘 에비쇼유(1,155엔) : 새우향 가장 살아있음</div>
+<div class="bt" style="margin-top:6px">※ 주문 시 면 굵기 선택 가능 (굵은 면 추천)</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 케야키 (けやき)</div>
+<div class="cmeta">위치: 국내선 터미널 3층 홋카이도 라멘 도장 (가장 안쪽)<br>
+영업: 10:00–20:30<br>
+예약: 불가 / 웨이팅 적거나 없음</div>
+<div class="bt">삿포로 스스키노 본점을 둔 된장 라멘의 명가<br>
+3가지 된장을 블렌딩한 진하고 깊은 미소 국물</div>
+<div class="sub-ttl" style="margin-top:8px">추천 메뉴</div>
+<div class="mi">미소라멘(870엔) : 시그니처</div>
+<div class="mi">콘버터라멘(1,100엔) : 달콤하고 고소함</div>
+<div class="mi">게살라멘 카니카니(1,500엔) : 공항 한정 메뉴</div>
+</div>
+
+<div class="sub-ttl" style="margin-top:14px">디저트 <span style="font-size:12px;font-weight:400;color:#4a6a8a">국내선 터미널 2층</span></div>
+<div class="bt">식사 후 에스컬레이터 or 엘리베이터로 한 층 내려가기</div>
+<div class="warn">⚠️ 아이스크림은 여기서 다 먹기! 보안 통과 후엔 반입 불가</div>
+
+<div class="card">
+<div class="cname">■ 키노토야 신치토세 공항점 (KINOTOYA / きのとや)</div>
+<div class="cmeta">위치: 국내선 터미널 2층<br>
+영업: 08:00–20:00 / 예약: 불필요 (테이크아웃 형태)</div>
+<div class="mi">극상 우유 소프트(540엔) : 총선거 6연패 1위</div>
+<div class="mi">말차 소프트(미확인) : 공항 한정 (현장 확인)</div>
+<div class="mi">갓 구운 치즈 타르트(216엔) : 기념품 1위</div>
+<div class="mi">갓 구운 블루베리 치즈 타르트(216엔) : 공항 한정</div>
+<div class="tip">💡 공항 2층에 두 곳 나란히 있으니 헷갈리지 말 것<br>
+키노토야 신치토세 공항점 → 소프트아이스크림, 치즈 타르트<br>
+삿포로 농학교 팩토리점 → 애플파이, 치즈케이크, 밀크쿠키</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 크레미아 (CREMIA / カフェテラス Boren)</div>
+<div class="cmeta">위치: 국내선 터미널 2층 (센터 플라자 바로 옆)<br>
+영업: 07:30–20:00<br>
+가격대: 550엔~650엔</div>
+<div class="mi">크레미아 더 리치 : 진한 우유 맛, 랑그드샤 콘</div>
+<div class="mi">크레미아 쇼콜라 : 진한 초콜릿 맛</div>
+<div class="mi">크레미아 믹스 : 우유+초코 동시에</div>
+<div class="tip">💡 랑그드샤 콘은 잘 부서지니 주의!</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 유키지루시 파를러 (雪印パーラー)</div>
+<div class="cmeta">위치: 국내선 터미널 2층</div>
+<div class="mi">스노우 로열 아이스크림 : 유지방 높고 고소하고 깔끔한 뒷맛</div>
+<div class="tip">💡 클래식한 맛 선호하는 부모님께 최고</div>
+</div>
+
+<div class="card">
+<div class="cname">■ 로이즈 초콜릿 월드 (Royce' Chocolate World) <span class="bdg bdg-g">보안 후 반입 가능!</span></div>
+<div class="cmeta">위치: 국내선-국제선 연결 통로 3층 (스마일 로드)<br>
+국제선으로 이동하면서 자연스럽게 들를 수 있음</div>
+<div class="mi">생초콜릿 크로와상 : 공항에서만 파는 갓 구운 빵</div>
+<div class="tip">💡 아이스크림이 아니라 반입 가능, 게이트 가는 길에 들르기 딱!</div>
+</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">14:15 – 14:25</span><span class="sec-ttl">식당 → 국제선 터미널 이동</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">식당(국내선 터미널) → 국제선 터미널 3층 보안 검색대<br>
+무빙워크 이용, 빈손으로 이동<br>
+소요시간 약 7분</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">14:25 – 15:05</span><span class="sec-ttl">출국 심사 & 보안 통과</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">출국 심사 & 보안 검색대 통과<br>
+여권 + 탑승권 제시 후 보안 통과<br>
+소요시간 약 30~40분</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">15:05 – 15:20</span><span class="sec-ttl">자유시간</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="sub-sec"><div class="sub-ttl">1. 면세 환급</div>
+<div class="bt">보안 검색대를 지나면 세관(Customs) 카운터가 있다<br>
+여권 스캔하거나 직원에게 여권 보여주기만 하면 끝 (1~2분)<br>
+일본의 면세(Tax Free) 시스템은 '물건을 살 때' 현장에서 바로 할인을 받거나 환급을 받는 방식<br>
+즉, 돈키호테·드럭스토어·백화점 등에서 결제할 때 여권 제시하면 소비세(10%)가 제외된 가격으로 바로 결제된다<br>
+공항에서 영수증을 따로 제출할 필요 없다</div>
+<div class="warn">⚠️ 일본 내에서 면세로 구매한 상품 봉투 뜯지 말 것! 봉투를 뜯으면 "일본에서 사용했다"는 뜻이 되어서 면세 혜택이 취소될 수 있다</div></div>
+<div class="sub-sec"><div class="sub-ttl">2. 기념품 쇼핑 (보안 후 구역)</div>
+<div class="bt">홋카이도 한정 과자, 로이즈 초콜릿 등<br>
+화장품·주류 면세 구매 가능</div></div>
+<div class="sub-sec"><div class="sub-ttl">3. 화장실</div>
+<div class="bt">게이트 이동 전에 반드시 들를 것</div>
+<div class="tip">💡 비행기 이륙 후 벨트 사인 꺼질 때까지(약 30~40분) 화장실 이용 어려움</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">15:20 – 15:40</span><span class="sec-ttl">탑승 게이트 이동 & 대기</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">탑승 게이트로 이동 → 탑승 시작<br>
+대한항공 KE770 / A321-neo (182석) / 일반석</div>
+<div class="warn">⚠️ 탑승 마감은 보통 비행기 출발 20~30분 전 (15:50 전후)<br>
+늦어도 15:40 전에 게이트 도착할 것!</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">16:20 – 19:30</span><span class="sec-ttl">일본 삿포로 → 한국 인천 이동 (비행기) ✈️</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">일본 삿포로 → 한국 인천<br>
+비행기로 이동</div>
+<div class="card"><div class="cname">기내식 — 가벼운 식사</div>
+<div class="mi">샐러드 (고구마 샐러드)</div>
+<div class="mi">주요리 (불고기소스의 닭다리 구이)</div>
+<div class="mi">디저트 (파인애플)</div>
+<div class="mi">빵</div>
+<div class="tip">💡 정해진 메뉴로 1회 제공</div></div>
+<div class="card"><div class="cname">주류 및 음료</div>
+<div class="mi">맥주 (아사히 / 카스)</div>
+<div class="mi">주스 (오렌지 / 파인애플 / 토마토 / 구아바)</div>
+<div class="mi">탄산음료 (콜라 / 콜라 제로 / 스프라이트 / 탄산수)</div>
+<div class="mi">차 (녹차 / 홍차 / 캐모마일)</div>
+<div class="mi">커피 (커피 / 디카페인)</div>
+<div class="tip">💡 무료로 계속 추가 요청 가능</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">19:30 – 20:30</span><span class="sec-ttl">대한민국 인천공항 제2터미널(T2) 도착 & 입국 수속</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">입국 수속 및 짐 찾기</div>
+<div class="sub-sec"><div class="sub-ttl">1. 입국 심사</div>
+<div class="bt">여권 제시 후 입국 심사대 통과</div>
+<div class="tip">💡 자동출입국심사 등록자는 자동심사대 이용 가능 (빠름)</div></div>
+<div class="sub-sec"><div class="sub-ttl">2. 수하물 수취</div>
+<div class="bt">짐 찾기 컨베이어 벨트에서 캐리어 찾기<br>
+탑승권 편명(KE770) 확인 후 해당 벨트로 이동</div></div>
+<div class="sub-sec"><div class="sub-ttl">3. 세관 신고</div>
+<div class="bt">신고할 물건 없으면 그냥 통과<br>
+신고 물건 있으면 세관 신고서 작성 후 제출</div>
+<div class="warn">⚠️ 일본에서 구매한 물건 총액 $800 초과 시 신고 필요</div></div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">20:30 – 21:30</span><span class="sec-ttl">인천공항 제2터미널(T2) → 집 이동 🚕</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">택시로 이동<br>
+제2터미널(T2) 1층 택시 승강장으로 이동 → 택시 탑승 → 집</div>
+</div>
+
+<div class="sec-hd" onclick="tg(this)"><span class="sec-time">21:30</span><span class="sec-ttl">집 도착! 🏠</span><span class="chev">▾</span></div>
+<div class="sec-bd">
+<div class="hl">짐 풀고 휴식 🎉</div>
+</div>
+
+</div>
+</div></div>
+<script>
+function sd(n){
+  document.querySelectorAll('.dp').forEach((p,i)=>p.classList.toggle('active',i===n));
+  document.querySelectorAll('.tab').forEach((t,i)=>t.classList.toggle('active',i===n));
+  window.scrollTo(0,0);
+}
+function tg(h){
+  var b=h.nextElementSibling;
+  var c=h.querySelector('.chev');
+  var o=b.classList.toggle('open');
+  c.classList.toggle('open',o);
+}
+</script>
+</body></html>
